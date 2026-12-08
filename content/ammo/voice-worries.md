@@ -1,0 +1,14 @@
+# How users phrase the worry
+
+Seed of real-user style concerns to answer in plain English. Keep the user's framing; do not copy any competitor article.
+
+- "The listed price seems low, but what else shows up on the invoice?"
+- "I turned the server off and I am still being charged — why?"
+- "Do I pay for storage even when the site is idle?"
+- "Will traffic overage surprise me at the end of the month?"
+- "Is the IP address extra?"
+- "Does the backup plan cover my extra disk?"
+- "Should I pay monthly or annually, and what happens at renewal?"
+- "How much RAM do I actually need for this kind of site?"
+- "Are prices the same in a US region?"
+- "What happens to the free tier if usage grows?"

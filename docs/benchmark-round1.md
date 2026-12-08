@@ -1,0 +1,30 @@
+# Round 1 benchmark gap queue — keyword `vps cost`
+
+- Locked keyword: `vps cost` (en-US, geo US). TOP3 locked: getdeploying.com, vpspricetracker.com, comparevps.com. Do not change during this 28-day round.
+- Site: https://vpscostlens.com/. Sources of truth: GSC (index/clicks/ranking), GA4 (visitors). No estimates.
+
+## Reading scope (recorded honestly; not all 30 pages read)
+
+| Site | Read page by page | Not read page by page (catalog entries same type) |
+|---|---|---|
+| getdeploying.com | /reference/compute-prices; /oracle-cloud | Other provider subpages, /gpus/<model> routes; sitemap 403 |
+| vpspricetracker.com | Home; /providers | /provider/<Name>/vps and /server subpages; no sitemap |
+| comparevps.com | Home; /vps; /cheap-servers; /how-to-compare; /blog | /vps /dedicated /gpu /windows-servers /crypto-servers /storage /deals and /hosting/<provider> subpages |
+
+## Gap queue (largest first; one gap per article)
+
+1. **Bill composition breakdown**: extras beyond headline price (IPv4, backups, transfer overage, block storage, snapshots, OS license, tax) with per-field official anchors. — Published: /guides/vps-price-extra-fees/ (2026-12-08).
+2. **Hourly billing, monthly cap, shutdown, deletion**: reproducible state-cost arithmetic with official billing-doc paragraphs.
+3. **Cost by workload**: blog, small site, game server, database, small app → which shape → verified official monthly price.
+4. **Monthly vs annual prepayment arithmetic**: 12-month cash flow, renewal drop-off, balance vs service term.
+5. **$ / GB RAM, $ / GB SSD derived efficiency**: formula and scope stated; excludes network/support/uptime scoring.
+6. **US-region view**: US-region price and extras; unverified regions marked Not obtained.
+7. **Cost-style question-and-answer blocks**: pick questions from content/ammo/questions.md, one block per question.
+8. **Free tier → paid entry**: limits, reclamation conditions, upgrade path.
+9. **Upgrade ladder**: adjacent-tier price and spec change within one provider.
+
+## Evidence rules
+
+- Numbers only from official pages or existing verified observations in this repo; unobtained items labelled Not obtained.
+- Do not copy TOP3 wording; learn structure and angle only.
+- Each article: first screen answers the question; exclusive ≥30%; no Chinese traces, no video title/channel name; one gap.
