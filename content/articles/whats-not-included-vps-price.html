@@ -1,0 +1,53 @@
+<h1>What extra fees are not included in a VPS base price?</h1>
+<p>The listed monthly plan price usually covers compute, the boot disk and the advertised monthly transfer. The extras that can change the bill are a public IPv4 address, optional backups, outbound traffic past the allowance, separate block storage, snapshots or images, a paid OS license, managed services and tax. The worked examples below use DigitalOcean and Akamai/Linode rates already checked against official pricing and billing documents on 13 Nov 2026; line items from other providers are marked <strong>Not obtained</strong> instead of estimated.</p>
+<h2>Fee components to check before checkout</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="VPS fee components, scroll horizontally"><table><thead><tr><th scope="col">Component</th><th scope="col">What it adds</th><th scope="col">How it is usually billed</th><th scope="col">Status on this page</th></tr></thead><tbody>
+<tr><th scope="row">Base compute</th><td>vCPU, RAM, boot disk and the advertised monthly transfer</td><td>Monthly cap, or hourly usage accruing against the cap</td><td>Verified rows in our <a href="/compare/">published plan list</a></td></tr>
+<tr><th scope="row">Public IPv4 address</th><td>Static outbound IP attached to the instance</td><td>Included on some plans; billed extra on others</td><td>DigitalOcean bundled plans include one public IPv4; other providers' IPv4 surcharge: <strong>Not obtained</strong></td></tr>
+<tr><th scope="row">Backups</th><td>Automated instance snapshots with retention</td><td>Percentage of the compute price, or a per-plan monthly fee</td><td>DigitalOcean weekly 20% / daily 30%; Akamai/Linode backup fee is plan-specific, $2.00 to $240.00 per month on the checked table</td></tr>
+<tr><th scope="row">Transfer overage</th><td>Outbound traffic past the pooled allowance</td><td>Per GB or GiB above the pool</td><td>DigitalOcean $0.01/GiB; Akamai/Linode $0.005/GB</td></tr>
+<tr><th scope="row">Block storage</th><td>A separate attached volume, independent of the boot disk</td><td>Per GB-month</td><td>DigitalOcean Standard volume $0.10/GiB-month; Akamai/Linode $0.10/GB-month</td></tr>
+<tr><th scope="row">Snapshots and images</th><td>Stored disk images kept after the instance is gone</td><td>Per GB-month</td><td>DigitalOcean snapshot $0.06/GB-month; Akamai/Linode image-storage quote: <strong>Not obtained</strong> here</td></tr>
+<tr><th scope="row">OS or Windows license</th><td>Licensed OS image on top of the Linux base image</td><td>Per month, or one-time license fee</td><td><strong>Not obtained</strong> per provider on this page; do not fold license cost into the Linux base price</td></tr>
+<tr><th scope="row">Managed service</th><td>Patching, administration, support tier or control panel</td><td>Separate plan or add-on fee</td><td><strong>Not obtained</strong></td></tr>
+<tr><th scope="row">Tax</th><td>Sales tax or VAT applied to the listed price</td><td>Depends on the account location at checkout</td><td>No tax-inclusive total was obtained; list prices below are before tax</td></tr>
+</tbody></table></div>
+<h2>Worked DigitalOcean subtotal: one full billed month</h2>
+<section data-authored-calculation="do-subtotal"><p>Scenario assumptions: one 1 GiB Basic Regular Droplet kept for a complete billed month; weekly basic backups; 100 GiB outbound overage; one 50 GiB Standard block volume; one 20 GB snapshot. Daily backups are a separate alternative, not added on top of weekly. Tax, account credits and any other resources are excluded.</p>
+<p><strong>Base $6.00 + backups $6.00 × 20% = $1.20 + overage 100 × $0.01 = $1.00 + volume 50 × $0.10 = $5.00 + snapshot 20 × $0.06 = $1.20 = $14.40 per month.</strong> This is our arithmetic from labelled assumed quantities, not an invoice. A powered-off Droplet still accrues the compute charge; destroying the Droplet stops its compute billing, but a retained volume or snapshot keeps charging until it is deleted.</p>
+<p>Evidence: <a href="https://www.digitalocean.com/pricing/droplets">Droplet pricing, Basic Regular 1 GiB row and Backups entries</a>; <a href="https://docs.digitalocean.com/platform/billing/bandwidth/">Bandwidth Billing, Droplets</a>; <a href="https://docs.digitalocean.com/products/volumes/details/pricing/">Volume Pricing</a>; <a href="https://docs.digitalocean.com/products/snapshots/details/pricing/">Snapshots Pricing</a>. Checked 2026-11-13 02:10 UTC.</p></section>
+<h2>Worked Akamai / Linode subtotal: one full billed month</h2>
+<section data-authored-calculation="linode-subtotal"><p>Scenario assumptions: one Nanode 1 GB for a complete billed month with the instance-backup add-on; two full-month instances in the same eligible transfer pool contribute 1 TB each, and assumed outbound usage is 1,300 GB plus 900 GB; one separate 40 GB Block Storage volume. Snapshot or image storage, tax and credits are excluded.</p>
+<p><strong>Base $5.00 + backup $2.00 + overage max(0, 2,200 − 2,048) × $0.005 = 152 × $0.005 = $0.76 + volume 40 × $0.10 = $4.00 = $11.76 per month.</strong> Akamai bills network transfer in binary units on the pooled allowance; the example uses the provider's own GB label. These quantities are our scenario, not measured usage.</p>
+<p>Evidence: <a href="https://www.akamai.com/cloud/pricing/cpu">Shared CPU pricing, North America, Nanode row</a>; <a href="https://www.akamai.com/cloud/pricing/backups">Backups pricing, Nanode monthly row</a>; <a href="https://www.akamai.com/cloud/pricing/block-storage">Block Storage pricing, 40 GB row</a>; <a href="https://techdocs.akamai.com/cloud-computing/docs/network-transfer-usage-and-costs">Network transfer usage and costs</a>. Checked 2026-11-13 03:54 UTC.</p></section>
+<h2>What to check line by line</h2>
+<ul>
+<li>Is a public IPv4 included, or does the provider charge for it?</li>
+<li>Are backups a percentage of compute or a fixed per-plan fee, and do they cover the attached volume?</li>
+<li>Is the transfer allowance pooled across the team or per instance, and which pool applies?</li>
+<li>Are extra volumes and snapshots separate charges that survive deleting the instance?</li>
+<li>Does the image you want carry an OS license fee?</li>
+<li>What does the checkout add for tax, and what credits apply?</li>
+<li>Shutting the operating system down is not cancellation: clean up retained resources to stop their billing.</li>
+</ul>
+<h2>What was not obtained</h2>
+<ul>
+<li>Per-provider IPv4 surcharge beyond the DigitalOcean bundled-plan note: <strong>Not obtained</strong>.</li>
+<li>Windows or other OS license monthly price for each provider: <strong>Not obtained</strong>.</li>
+<li>Managed-service and control-panel add-on prices: <strong>Not obtained</strong>.</li>
+<li>Tax-inclusive checkout total and account-specific credits: <strong>Not obtained</strong>.</li>
+<li>Other-region prices for the plans above: <strong>Not obtained</strong>; North America scope applies to the Akamai rows.</li>
+</ul>
+<h2>Sources and check date</h2>
+<p>Official pricing and billing pages checked 2026-11-13 02:10 UTC (DigitalOcean) and 2026-11-13 03:54 UTC (Akamai/Linode). These are dated editorial observations, not live checkout quotes. Worked budgets use labelled assumed quantities; no competitor price or billing rule is reproduced on this page.</p>
+<ul>
+<li><a href="https://www.digitalocean.com/pricing/droplets">DigitalOcean Droplet pricing</a></li>
+<li><a href="https://docs.digitalocean.com/products/droplets/details/pricing/">DigitalOcean Droplet pricing documentation</a></li>
+<li><a href="https://docs.digitalocean.com/platform/billing/bandwidth/">DigitalOcean Bandwidth Billing</a></li>
+<li><a href="https://docs.digitalocean.com/products/volumes/details/pricing/">DigitalOcean Volume Pricing</a></li>
+<li><a href="https://docs.digitalocean.com/products/snapshots/details/pricing/">DigitalOcean Snapshots Pricing</a></li>
+<li><a href="https://www.akamai.com/cloud/pricing/cpu">Akamai Cloud Shared CPU pricing</a></li>
+<li><a href="https://www.akamai.com/cloud/pricing/backups">Akamai Cloud Backups pricing</a></li>
+<li><a href="https://www.akamai.com/cloud/pricing/block-storage">Akamai Cloud Block Storage pricing</a></li>
+</ul>
+<p><a href="/">Home</a> · <a href="/compare/">Compare published plans</a> · <a href="/pricing/digitalocean/">DigitalOcean pricing guide</a> · <a href="/pricing/linode/">Linode pricing guide</a> · <a href="/methodology/">Methodology</a></p>

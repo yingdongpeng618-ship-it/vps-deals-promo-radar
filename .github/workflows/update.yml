@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['*.py', 'templates/**', 'assets/**', '.ilang/**', 'tests/**', '.github/workflows/**']
+    paths: ['*.py', 'templates/**', 'assets/**', '.ilang/**', 'tests/**', 'content/**', '.github/workflows/**']
 permissions:
   contents: write
 concurrency:

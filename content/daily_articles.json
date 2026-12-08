@@ -1,0 +1,12 @@
+[
+  {
+    "route": "/guides/vps-price-extra-fees/",
+    "title": "What extra fees are not included in a VPS base price?",
+    "description": "Line-by-line VPS fee components: IPv4, backups, transfer overage, block storage, snapshots, OS license, managed service and tax, with two worked monthly subtotals from official DigitalOcean and Akamai/Linode rates.",
+    "body_file": "whats-not-included-vps-price.html",
+    "gap": "账单构成拆解：标题价之外的费用组件与字段级出处",
+    "status": "published",
+    "checked": "2026-11-13T03:54:53.139Z",
+    "notes": "Round 1 article 1. Facts reused from already-verified DigitalOcean and Linode observations; unobtained line items labelled Not obtained."
+  }
+]
