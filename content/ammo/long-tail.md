@@ -19,3 +19,7 @@ Daily loop appends searched/observed phrases here. One article may target one ph
 - VPS price per GB RAM
 - US region VPS price comparison
 - free VPS limits before paid plan
+- does a powered-off VPS still cost money
+- difference between shutting down and deleting a VPS
+- what keeps charging after I delete a VPS
+- VPS hourly billing monthly cap explained

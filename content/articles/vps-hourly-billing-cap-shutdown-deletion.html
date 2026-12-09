@@ -1,0 +1,59 @@
+<h1>Does a powered-off VPS still cost money? How hourly billing, the monthly cap, shutdown and deletion change your bill</h1>
+<p>Yes, on the capped plans checked here, a powered-off VPS still accrues a compute charge because the resources stay reserved; shutting the operating system down does not stop billing, and deleting the instance is what ends its compute charge. A monthly cap stops hourly compute from climbing past the listed monthly rate, but retained volumes, snapshots, extra IPv4 and backups keep billing separately. The worked examples below use DigitalOcean bundled Basic Regular plans and Akamai/Linode Shared CPU rates already checked against official billing documents on 12–13 Nov 2026, with the same public billing pages re-checked on 9 Dec 2026; any rule we did not check is marked <strong>Not obtained</strong> instead of estimated.</p>
+<h2>How hourly accrual meets the monthly cap</h2>
+<p>Both checked providers pair an hourly rate with a monthly cap, but the rounding and floor differ. DigitalOcean bundled CPU Droplets bill per second, with a minimum charge of 60 seconds or USD 0.01, whichever is higher, and cap usage at 672 hours (28 days) per month. Akamai/Linode Shared CPU services accrue at the hourly rate up to the monthly cap, and usage is rounded up to the nearest hour. Network transfer overages and separately billed services sit outside the compute cap.</p>
+<table><thead><tr><th scope="col">Checked plan</th><th scope="col">Monthly compute cap</th><th scope="col">Hourly compute rate</th><th scope="col">Billing scope</th></tr></thead><tbody>
+<tr><th scope="row">DigitalOcean Basic Regular 1 GiB</th><td>$6.00</td><td>$0.00893</td><td>Per second; 672-hour cap; minimum 60 seconds or $0.01, whichever is higher</td></tr>
+<tr><th scope="row">DigitalOcean Basic Regular 512 MiB</th><td>$4.00</td><td>$0.00595</td><td>Same bundled CPU billing scope</td></tr>
+<tr><th scope="row">Akamai Nanode 1 GB (Shared CPU)</th><td>$5.00</td><td>$0.0075</td><td>Hourly accrual rounded up to the nearest hour, up to the monthly cap</td></tr>
+</tbody></table>
+<h2>Worked short-job arithmetic: DigitalOcean</h2>
+<section data-authored-calculation="do-short-job"><p>Scenario: one DigitalOcean Basic Regular 1 GiB Droplet exists for 3 hours and is then destroyed. Assumed runtime only; no backups, volume, snapshot or transfer overage.</p>
+<p><strong>3 × $0.00893 = $0.02679.</strong> This is above the USD 0.01 floor and well below the $6.00 monthly cap, so the compute line is the hourly product. The exact cent on the invoice depends on the provider's currency rounding, which we have <strong>Not obtained</strong>; $0.02679 is a formula result, not an invoice quote. A full 672-hour capped month on the same plan reaches 672 × $0.00893 ≈ $6.00 and stops at the $6.00 cap.</p>
+<p>Evidence: <a href="https://docs.digitalocean.com/products/droplets/details/pricing/#bundled-cpu-droplet-billing">Bundled CPU Droplet Billing, per-second, 672-hour cap and minimum charge paragraphs</a>; hourly and monthly cells from the <a href="https://www.digitalocean.com/pricing/droplets">Basic Regular pricing table</a>. Checked 2026-12-09.</p></section>
+<h2>Worked short-job arithmetic: Akamai / Linode</h2>
+<section data-authored-calculation="akamai-short-job"><p>Scenario: one Akamai Nanode 1 GB exists for 24 hours and one minute, then is deleted. Assumed runtime only; no backup add-on, volume or overage.</p>
+<p>Akamai rounds usage up to the nearest hour, so 24 hours 1 minute bills as 25 hours: <strong>25 × $0.0075 = $0.1875</strong>, below the $5.00 monthly cap. Exactly 24 hours bills as 24 × $0.0075 = $0.18. The partial extra hour adds $0.0075 before invoice rounding; the account's final currency rounding result is <strong>Not obtained</strong>. A service present for the whole billed month reaches the $5.00 cap instead of the hourly product.</p>
+<p>Evidence: <a href="https://techdocs.akamai.com/cloud-computing/docs/understanding-how-billing-works">Billing, hourly accrual, nearest-hour rounding and monthly-cap scenario paragraphs</a>; Nanode $/Hr and $/Mo cells on the <a href="https://www.akamai.com/cloud/pricing/cpu">Shared CPU pricing page</a>. Checked 2026-12-09.</p></section>
+<h2>What each billing state does to the bill</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="VPS billing states and charges, scroll horizontally"><table><thead><tr><th scope="col">State</th><th scope="col">Compute charge</th><th scope="col">Retained add-ons</th><th scope="col">Checked rule</th></tr></thead><tbody>
+<tr><th scope="row">Powered on and retained</th><td>Accrues hourly up to the monthly cap</td><td>Volume, snapshot, backups and overage bill separately</td><td>DO and Akamai billing documents, 2026-12-09 check</td></tr>
+<tr><th scope="row">Powered off but retained</th><td>Still charged; resources stay reserved on the hypervisor</td><td>Still retained and still charged</td><td>DO: a powered-off bundled Droplet remains billed; Akamai: an inactive or powered-off service still accrues until deleted</td></tr>
+<tr><th scope="row">Instance deleted, add-ons kept</th><td>Compute billing ends on destruction or deletion</td><td>Volume, snapshot or extra IP kept after deletion keeps charging</td><td>DO: billing ends when the Droplet is destroyed; Akamai: an attached volume can survive deleting the Linode</td></tr>
+<tr><th scope="row">All resources deleted</th><td>No further charge for those resources</td><td>None retained; elapsed charges still appear on the next invoice</td><td>Akamai FAQ: the invoice includes charges accrued during the cycle</td></tr>
+</tbody></table></div>
+<h2>Worked state subtotal: DigitalOcean 1 GiB</h2>
+<section data-authored-calculation="do-state"><p>Scenario assumptions: one complete billed month; one Basic Regular 1 GiB Droplet; one 20 GiB Standard block volume; one 10 GB snapshot. No backup add-on, no transfer overage, no tax or credits. Quantities are our scenario, not measured usage.</p>
+<p><strong>Powered on or powered off and retained: $6.00 compute cap + 20 × $0.10 = $2.00 volume + 10 × $0.06 = $0.60 snapshot = $8.60.</strong> The powered-off state does not remove the compute line here. <strong>Droplet destroyed, volume and snapshot retained: $2.00 + $0.60 = $2.60.</strong> <strong>Volume and snapshot also deleted: $0.00 for these resources.</strong></p>
+<p>Evidence: volume rate from <a href="https://docs.digitalocean.com/products/volumes/details/pricing/">Volume Pricing</a>; snapshot rate from <a href="https://docs.digitalocean.com/products/snapshots/details/pricing/">Snapshots Pricing</a>; powered-off and destruction rules from the <a href="https://docs.digitalocean.com/products/droplets/details/pricing/#bundled-cpu-droplet-billing">Bundled CPU Droplet Billing section</a>. Checked 2026-12-09.</p></section>
+<h2>Worked state subtotal: Akamai Nanode 1 GB</h2>
+<section data-authored-calculation="akamai-state"><p>Scenario assumptions: one complete billed month; one Nanode 1 GB; one 40 GB Block Storage volume. No backup add-on, no transfer overage, no tax or credits.</p>
+<p><strong>Retained powered on or off: $5.00 compute cap + 40 × $0.10 = $4.00 volume = $9.00.</strong> <strong>Linode deleted, volume retained: $4.00.</strong> <strong>Both deleted: $0.00 for these resources.</strong> The retained volume alone runs $4.00 × 12 = $48.00 over twelve complete months at the checked rate, so cleanup after deletion is a separate step from shutting the VM down.</p>
+<p>Evidence: <a href="https://techdocs.akamai.com/cloud-computing/docs/billing-faqs">Billing FAQ, inactive-service and mid-month deletion paragraphs</a>; <a href="https://techdocs.akamai.com/cloud-computing/docs/block-storage">Block Storage, volume-persists-after-Linode-deletion paragraph</a>; 40 GB row on the <a href="https://www.akamai.com/cloud/pricing/block-storage">Block Storage pricing page</a>. Checked 2026-12-09.</p></section>
+<h2>Rules that do not apply to these examples</h2>
+<ul>
+<li>Some plans have no monthly cap: DigitalOcean v5 configurations and Akamai G8 dedicated Linodes, GPU Linodes and additional IPv4 addresses bill actual hours with no monthly price cap. The examples above use capped bundled Basic Regular and Shared CPU plans only.</li>
+<li>Network transfer overage is excluded from the compute cap on the Akamai side; DigitalOcean bills excess outbound at $0.01/GiB on the team pool.</li>
+<li>Charges accrued before deletion still appear on the next invoice; the deletion action stops future accrual, not the elapsed-time line.</li>
+</ul>
+<h2>What was not obtained</h2>
+<ul>
+<li>Billing-state rules for providers beyond DigitalOcean and Akamai/Linode: <strong>Not obtained</strong>; do not carry these rules to another host without checking its billing document.</li>
+<li>Per-account currency rounding on hourly products: <strong>Not obtained</strong>; hourly products are shown as formula results.</li>
+<li>Refund policy for elapsed time before deletion: <strong>Not obtained</strong> on this page; the FAQ establishes that elapsed charges still invoice.</li>
+<li>Other-region rates for the Akamai rows: <strong>Not obtained</strong>; North America scope applies.</li>
+</ul>
+<h2>Sources and check date</h2>
+<p>Official billing and pricing pages checked 2026-12-09 against the public provider documentation; the underlying table observations were first reviewed 12–13 Nov 2026. These are dated editorial checks, not live checkout quotes. Worked budgets use labelled assumed quantities; no competitor billing rule is reproduced on this page.</p>
+<ul>
+<li><a href="https://docs.digitalocean.com/products/droplets/details/pricing/#bundled-cpu-droplet-billing">DigitalOcean Bundled CPU Droplet Billing</a></li>
+<li><a href="https://www.digitalocean.com/pricing/droplets">DigitalOcean Droplet pricing table</a></li>
+<li><a href="https://docs.digitalocean.com/products/volumes/details/pricing/">DigitalOcean Volume Pricing</a></li>
+<li><a href="https://docs.digitalocean.com/products/snapshots/details/pricing/">DigitalOcean Snapshots Pricing</a></li>
+<li><a href="https://techdocs.akamai.com/cloud-computing/docs/understanding-how-billing-works">Akamai Cloud billing overview</a></li>
+<li><a href="https://techdocs.akamai.com/cloud-computing/docs/billing-faqs">Akamai Cloud Billing FAQ</a></li>
+<li><a href="https://techdocs.akamai.com/cloud-computing/docs/block-storage">Akamai Cloud Block Storage documentation</a></li>
+<li><a href="https://www.akamai.com/cloud/pricing/cpu">Akamai Shared CPU pricing</a></li>
+<li><a href="https://www.akamai.com/cloud/pricing/block-storage">Akamai Block Storage pricing</a></li>
+</ul>
+<p><a href="/">Home</a> · <a href="/compare/">Compare published plans</a> · <a href="/guides/vps-price-extra-fees/">What extra fees are not included in the base price</a> · <a href="/pricing/digitalocean/">DigitalOcean pricing guide</a> · <a href="/pricing/linode/">Linode pricing guide</a> · <a href="/methodology/">Methodology</a></p>

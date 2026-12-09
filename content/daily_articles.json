@@ -8,5 +8,15 @@
     "status": "published",
     "checked": "2026-11-13T03:54:53.139Z",
     "notes": "Round 1 article 1. Facts reused from already-verified DigitalOcean and Linode observations; unobtained line items labelled Not obtained."
+  },
+  {
+    "route": "/guides/vps-hourly-billing-cap-shutdown-deletion/",
+    "title": "Does a powered-off VPS still cost money? Hourly billing, caps, shutdown and deletion",
+    "description": "Reproducible arithmetic for powered-on, powered-off and deleted VPS states, with DigitalOcean and Akamai/Linode official billing rules, hourly-to-cap examples and what survives deletion.",
+    "body_file": "vps-hourly-billing-cap-shutdown-deletion.html",
+    "gap": "小时计费、月度封顶、关机与删除的状态计费算术（官方计费段落可复算）",
+    "status": "published",
+    "checked": "2026-12-09T03:22:24.353Z",
+    "notes": "Round 1 article 2. Reuses verified DO bundled-plan and Akamai Shared CPU observations; billing wording re-checked against public docs 2026-12-09; unobtained rules labelled Not obtained."
   }
 ]
