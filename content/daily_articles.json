@@ -18,5 +18,15 @@
     "status": "published",
     "checked": "2026-12-09T03:22:24.353Z",
     "notes": "Round 1 article 2. Reuses verified DO bundled-plan and Akamai Shared CPU observations; billing wording re-checked against public docs 2026-12-09; unobtained rules labelled Not obtained."
+  },
+  {
+    "route": "/guides/cheapest-vps-12-month-cost/",
+    "title": "Cheapest VPS for 12 months: real total cost on one baseline",
+    "description": "Twelve-month compute totals for one 1 vCPU / 1 GB / 25 GB / 1 TB baseline across Vultr, DigitalOcean, Hostinger and Hetzner, with IPv4 and backup lines separated.",
+    "body_file": "cheapest-vps-12-month-cost.html",
+    "gap": "12 个月真实总成本折算：月付、年付、续费、IPv4、备份逐项计入，统一基准规格",
+    "status": "published",
+    "checked": "2026-12-10T03:32:18.964Z",
+    "notes": "Round 1 article 3. Official list prices checked 2026-12-10 against provider pages and the public Vultr plans API; unobtained lines labelled Not obtained; Hetzner total kept in EUR with no FX conversion."
   }
 ]
