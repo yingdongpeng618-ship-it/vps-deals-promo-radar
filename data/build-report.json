@@ -3,5 +3,10 @@
   "deals": 7,
   "providers": 1,
   "base_url": "https://vpscostlens.com",
-  "data_fetched_at": "2026-12-11T02:08:23+00:00"
+  "data_fetched_at": "2026-12-11T09:09:03+00:00",
+  "agent": {
+    "pages_indexed": 26,
+    "skill_digest": "sha256:ac87e4502b413efb07b57b5fe113c7092fa04f325ca681668a0d42c29eb81557",
+    "generated_at": "2026-12-11T09:09:03+00:00"
+  }
 }
