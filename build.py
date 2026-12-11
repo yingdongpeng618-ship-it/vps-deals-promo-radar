@@ -22,6 +22,7 @@ from lightsail_article import publish_lightsail_articles
 from hetzner_article import publish_hetzner, publish_pricing_index
 from oracle_article import publish_oracle, CHECKED as ORACLE_CHECKED
 from daily_article import publish_daily_articles
+from agent_discovery import build_agent_layer
 
 def esc(x): return html.escape(str(x), quote=True)
 def cost_analysis(o):
@@ -56,7 +57,7 @@ def build(config_path=None, output=None):
     if out.exists(): shutil.rmtree(out)
     out.mkdir(parents=True)
     shutil.copytree(ROOT/'assets',out/'assets')
-    asset_version = hashlib.sha256((ROOT/'assets/style.css').read_bytes()+(ROOT/'assets/ui.js').read_bytes()).hexdigest()[:12]
+    asset_version = hashlib.sha256((ROOT/'assets/style.css').read_bytes()+(ROOT/'assets/ui.js').read_bytes()+(ROOT/'assets/agent-tools.js').read_bytes()).hexdigest()[:12]
     month = datetime.now(timezone.utc).strftime('%B %Y'); checked = data['fetched_at']
     statuses = {p['id']:p for p in data['providers']}
     pages = []
@@ -125,7 +126,17 @@ def build(config_path=None, output=None):
     page('/methodology/',f"Methodology, disclosure & privacy | {cfg['brand']}",'How we verify official VPS prices, handle stale data and disclose affiliate links.',method,crumb='Methodology')
     error_body = '<section class="page-head"><h1>This page could not be found.</h1><p>The address may have changed. Return to the current plan list to continue comparing.</p><a class="button primary" href="/">View current plans</a></section>'
     (out/'404.html').write_text(template('base.html',asset_version=asset_version,title='Page not found | '+esc(cfg['brand']),description='Return to current verified VPS plans.',brand=esc(cfg['brand']),body=error_body,canonical='<meta name="robots" content="noindex">',schema='{"@context":"https://schema.org","@graph":[]}',url=esc(url('/404.html')),image=esc(url('/assets/og.png')),repository=esc(cfg['repository_url'])),encoding='utf-8')
-    (out/'robots.txt').write_text('User-agent: *\n'+('Allow: /\nSitemap: '+base+'/sitemap.xml\n' if base else 'Disallow: /\n'),encoding='utf-8')
+    if base:
+        robots_txt = (
+            'User-agent: *\n'
+            'Allow: /\n'
+            'Content-Signal: search=yes, ai-input=yes, ai-train=no\n'
+            'Agentmap: ' + base + '/.well-known/ai-catalog.json\n'
+            'Sitemap: ' + base + '/sitemap.xml\n'
+        )
+    else:
+        robots_txt = 'User-agent: *\nDisallow: /\n'
+    (out/'robots.txt').write_text(robots_txt,encoding='utf-8')
     pages.append(publish_vultr_article(out))
     pages.append(publish_hostinger_article(out))
     pages.append(publish_azure_article(out))
@@ -141,7 +152,8 @@ def build(config_path=None, output=None):
     (out/'_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Content-Security-Policy: default-src \'self\'; script-src \'self\' \'unsafe-inline\' https://www.googletagmanager.com; connect-src \'self\' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com; style-src \'self\'; img-src \'self\' data: https://*.google-analytics.com https://www.googletagmanager.com; frame-ancestors \'none\'\n',encoding='utf-8')
     from magazine_theme import apply_theme
     apply_theme(out,cfg,data,offers)
-    summary = {'pages':len(pages),'deals':len(offers),'providers':len(cfg['providers']),'base_url':base,'data_fetched_at':checked}
+    agent_summary = build_agent_layer(out, cfg, data)
+    summary = {'pages':len(pages),'deals':len(offers),'providers':len(cfg['providers']),'base_url':base,'data_fetched_at':checked,'agent':agent_summary}
     (ROOT/'data/build-report.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(summary)); return summary
 

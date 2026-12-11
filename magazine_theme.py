@@ -22,7 +22,7 @@ def apply_theme(output, cfg, data, offers):
         h=re.search(r'<head>(.*?)</head>',original,re.S).group(1)
         h=re.sub(r'<link rel="stylesheet"[^>]*>', '<link rel="stylesheet" href="/assets/magazine.css">', h)
         h=re.sub(r'<script src="[^"]+"[^>]*></script>', '',h)
-        return h+'<meta name="color-scheme" content="light"><script src="/assets/magazine.js" defer></script>'+analytics
+        return h+'<meta name="color-scheme" content="light"><script src="/assets/magazine.js" defer></script><script src="/assets/agent-tools.js" defer></script>'+analytics
     def shell(original, content, active):
         return '<!doctype html><html lang="en-US"><head>'+head(original)+'</head><body class="'+active+'"><a class="skip" href="#main">Skip to content</a>'+HEADER+'<main id="main">'+content+'</main>'+FOOTER.replace('<a href="/providers/digitalocean/">Providers</a>', ''.join('<a href="/providers/'+escape(p['id'])+'/">'+escape(p['name'])+'</a>' for p in cfg['providers'] if any(o['provider_id']==p['id'] for o in offers)))+'</body></html>'
     if offers:
