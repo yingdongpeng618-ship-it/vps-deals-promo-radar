@@ -28,5 +28,15 @@
     "status": "published",
     "checked": "2026-12-10T03:32:18.964Z",
     "notes": "Round 1 article 3. Official list prices checked 2026-12-10 against provider pages and the public Vultr plans API; unobtained lines labelled Not obtained; Hetzner total kept in EUR with no FX conversion."
+  },
+  {
+    "route": "/guides/vps-bandwidth-overage-cost/",
+    "title": "DigitalOcean bandwidth overage cost: when upgrading a Droplet beats paying excess transfer",
+    "description": "Break-even outbound GiB between adjacent DigitalOcean Basic Regular Droplets, solved from official monthly prices, included transfer and the $0.01 per GiB overage rate, with team-pool, capacity and tax limits stated.",
+    "body_file": "vps-bandwidth-overage-cost.html",
+    "gap": "同厂超额付费 vs 升一档的临界出站量拐点（官方月价、含 transfer 与 .01/GiB 费率可复算）",
+    "status": "published",
+    "checked": "2026-12-11T02:01:44.805Z",
+    "notes": "Round 1 article 4. DigitalOcean Basic Regular adjacent-pair break-even; official prices, transfer allowance and overage rate re-checked 2026-12-11; unobtained pool carry-in, tax, credits and other-provider rules labelled Not obtained."
   }
 ]
