@@ -38,5 +38,15 @@
     "status": "published",
     "checked": "2026-12-11T02:01:44.805Z",
     "notes": "Round 1 article 4. DigitalOcean Basic Regular adjacent-pair break-even; official prices, transfer allowance and overage rate re-checked 2026-12-11; unobtained pool carry-in, tax, credits and other-provider rules labelled Not obtained."
+  },
+  {
+    "route": "/low-cost-vps-server/",
+    "title": "Low cost VPS server: real monthly prices and per-GiB RAM and disk units",
+    "description": "Entry-tier VPS monthly prices from checked official pages, a DigitalOcean seven-plan spec-to-price unit table ($/GiB RAM and $/GiB disk), and a five-provider entry comparison with IPv4, backup and renewal lines separated.",
+    "body_file": "low-cost-vps-server.html",
+    "gap": "低价位 VPS 入口档实价对比与规格密度换算（每 GiB 内存/盘单价可复算；续费价差与附加费分列）",
+    "status": "published",
+    "checked": "2026-12-12T16:04:46Z",
+    "notes": "Round 1 article 5. DO seven-plan ladder from the 2026-12-12 verified snapshot; other four providers reuse already-recorded official observations with their own check dates; oversubscription, stock, tax, annual prepay, FX and search estimates labelled Not obtained."
   }
 ]
