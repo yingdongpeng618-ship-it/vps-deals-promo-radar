@@ -17,7 +17,7 @@
 2. **Hourly billing, monthly cap, shutdown, deletion**: reproducible state-cost arithmetic with official billing-doc paragraphs. — Published: /guides/vps-hourly-billing-cap-shutdown-deletion/ (2026-12-09).
 3. **Cost by workload**: blog, small site, game server, database, small app → which shape → verified official monthly price.
 4. **Monthly vs annual prepayment arithmetic**: 12-month cash flow, renewal drop-off, balance vs service term.
-5. **$ / GB RAM, $ / GB SSD derived efficiency**: formula and scope stated; excludes network/support/uptime scoring.
+5. **$ / GB RAM, $ / GB SSD derived efficiency**: formula and scope stated; excludes network/support/uptime scoring. — Published: /low-cost-vps-server/ (2026-12-13; per-GiB RAM and disk unit columns with stated limits; entry-tier five-provider comparison also in that page).
 6. **US-region view**: US-region price and extras; unverified regions marked Not obtained.
 7. **Cost-style question-and-answer blocks**: pick questions from content/ammo/questions.md, one block per question.
 8. **Free tier → paid entry**: limits, reclamation conditions, upgrade path.
