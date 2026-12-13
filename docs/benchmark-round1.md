@@ -15,7 +15,7 @@
 
 1. **Bill composition breakdown**: extras beyond headline price (IPv4, backups, transfer overage, block storage, snapshots, OS license, tax) with per-field official anchors. — Published: /guides/vps-price-extra-fees/ (2026-12-08).
 2. **Hourly billing, monthly cap, shutdown, deletion**: reproducible state-cost arithmetic with official billing-doc paragraphs. — Published: /guides/vps-hourly-billing-cap-shutdown-deletion/ (2026-12-09).
-3. **Cost by workload**: blog, small site, game server, database, small app → which shape → verified official monthly price.
+3. **Cost by workload**: blog, small site, game server, database, small app → which shape → verified official monthly price. — Published: /guides/vps-cost-by-workload-shape/ (2026-12-13; editorial workload-to-shape mapping over the seven verified shared-CPU plans; game-server and database rows flagged on-paper lower bounds with dedicated/optimized tiers Not obtained).
 4. **Monthly vs annual prepayment arithmetic**: 12-month cash flow, renewal drop-off, balance vs service term.
 5. **$ / GB RAM, $ / GB SSD derived efficiency**: formula and scope stated; excludes network/support/uptime scoring. — Published: /low-cost-vps-server/ (2026-12-13; per-GiB RAM and disk unit columns with stated limits; entry-tier five-provider comparison also in that page).
 6. **US-region view**: US-region price and extras; unverified regions marked Not obtained.
