@@ -48,5 +48,15 @@
     "status": "published",
     "checked": "2026-12-12T16:04:46Z",
     "notes": "Round 1 article 5. DO seven-plan ladder from the 2026-12-12 verified snapshot; other four providers reuse already-recorded official observations with their own check dates; oversubscription, stock, tax, annual prepay, FX and search estimates labelled Not obtained."
+  },
+  {
+    "route": "/guides/vps-cost-by-workload-shape/",
+    "title": "VPS cost by workload: which shape fits a blog, small site, game server, database or app",
+    "description": "Map five common VPS workloads to checked shared-CPU shapes and their verified monthly prices, with the bottleneck to watch, the upgrade signal, and the shared-CPU limits where production game servers and databases still need unverified dedicated tiers.",
+    "body_file": "vps-cost-by-workload-shape.html",
+    "gap": "按负载（静态小站/博客/小应用/游戏服/数据库）映射到已核实规格档与月价，附首要瓶颈、升级信号与 shared-CPU 适用边界",
+    "status": "published",
+    "checked": "2026-12-13T01:59:09Z",
+    "notes": "Round 1 article 6. Editorial workload-to-shape mapping over the seven 2026-12-13 verified DigitalOcean Basic Regular plans; game-server and database rows are on-paper lower bounds; dedicated/optimized/managed tiers, performance measurements and other-provider workload pricing labelled Not obtained."
   }
 ]
