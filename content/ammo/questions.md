@@ -9,7 +9,7 @@ One question per block (or several blocks per article). Answer in the first scre
 - [ ] Are backups billed on top of the compute plan?
 - [ ] How much does extra block storage cost per GB?
 - [ ] Is a public IPv4 address included?
-- [ ] Is monthly or yearly VPS payment cheaper over 12 months?
+- [x] Is monthly or yearly VPS payment cheaper over 12 months? — Published: /guides/monthly-vs-annual-vps-prepayment/
 - [x] What size VPS fits a small blog? — Published: /guides/vps-cost-by-workload-shape/
 - [x] What size VPS fits a small game server? — Published: /guides/vps-cost-by-workload-shape/
 - [x] What size VPS fits a small database? — Published: /guides/vps-cost-by-workload-shape/

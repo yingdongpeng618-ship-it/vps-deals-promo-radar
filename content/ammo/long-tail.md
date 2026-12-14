@@ -23,3 +23,6 @@ Daily loop appends searched/observed phrases here. One article may target one ph
 - difference between shutting down and deleting a VPS
 - what keeps charging after I delete a VPS
 - VPS hourly billing monthly cap explained
+- prepaid VPS vs monthly billing cash flow
+- VPS renewal price after a promotional term
+- does an unused prepaid VPS balance get refunded

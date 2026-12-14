@@ -9,3 +9,4 @@ Angles our site can own, anchored to official docs and labelled calculations.
 - Scenario arithmetic: labelled assumed quantities, never an invoice claim.
 - Evidence-first: every fact links to a named official section and check date.
 - Gap-first: write what catalogs omit, not another price card.
+- Payment-timing arithmetic: split the monthly outflow stream from the upfront prepay, and keep prepaid balance, service term and renewal drop-off as separate lines.

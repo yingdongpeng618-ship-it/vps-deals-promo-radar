@@ -12,3 +12,4 @@ Seed of real-user style concerns to answer in plain English. Keep the user's fra
 - "How much RAM do I actually need for this kind of site?"
 - "Are prices the same in a US region?"
 - "What happens to the free tier if usage grows?"
+- "If I prepay for a year and cancel early, do I get the leftover balance back?"

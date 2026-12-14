@@ -58,5 +58,15 @@
     "status": "published",
     "checked": "2026-12-13T01:59:09Z",
     "notes": "Round 1 article 6. Editorial workload-to-shape mapping over the seven 2026-12-13 verified DigitalOcean Basic Regular plans; game-server and database rows are on-paper lower bounds; dedicated/optimized/managed tiers, performance measurements and other-provider workload pricing labelled Not obtained."
+  },
+  {
+    "route": "/guides/monthly-vs-annual-vps-prepayment/",
+    "title": "Monthly vs yearly VPS payment: cash flow, renewal drop-off and prepay balance",
+    "description": "Monthly-billed versus annual-prepaid VPS cash flow over twelve months: verified DigitalOcean monthly totals, the one checked prepaid renewal drop-off, and the prepay balance and refund lines marked Not obtained where the official source did not state them.",
+    "body_file": "monthly-vs-annual-vps-prepayment.html",
+    "gap": "月付 vs 年付预付算术：12 个月现金流、续费落差、预付余额与服务期及退款边界",
+    "status": "published",
+    "checked": "2026-12-14T02:01:10Z",
+    "notes": "Round 1 article 7. Monthly x12 totals reproduced from the 2026-12-14 verified DigitalOcean Basic Regular ladder; annual prepay prices, prepay discounts, unused-balance refunds and other-provider renewal tariffs labelled Not obtained; Hostinger 24-month promo-to-renewal observation reused from an earlier repo check; Akamai/Linode prepay-balance rule cited from the billing FAQ; DigitalOcean no-refund statement scoped to that provider's support article."
   }
 ]
