@@ -20,3 +20,7 @@ Round 1, recorded 2026-12-08. Learn structure and angle; never reproduce their s
 
 ## Our structural edge to keep
 - Invoice-line decomposition, state-cost arithmetic, workload-to-shape answers, official-doc anchors with check dates, labelled scenario assumptions.
+
+## Round 1 region view note (2026-12-15)
+- The region facet competitors filter on (country/state, region) maps on our side to two separate official fields: the region's `available` flag and its `sizes` list; the public pricing table carries neither live inventory nor a per-region size list.
+- Edge: keep catalog list price and region availability as two distinct lines. Live region list, per-region available sizes and any regional price difference stay Not obtained where the authenticated source was not read; non-US or EUR observations keep their own scope and are not folded into a US comparison.
