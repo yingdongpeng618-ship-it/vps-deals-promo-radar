@@ -68,5 +68,15 @@
     "status": "published",
     "checked": "2026-12-14T02:01:10Z",
     "notes": "Round 1 article 7. Monthly x12 totals reproduced from the 2026-12-14 verified DigitalOcean Basic Regular ladder; annual prepay prices, prepay discounts, unused-balance refunds and other-provider renewal tariffs labelled Not obtained; Hostinger 24-month promo-to-renewal observation reused from an earlier repo check; Akamai/Linode prepay-balance rule cited from the billing FAQ; DigitalOcean no-refund statement scoped to that provider's support article."
+  },
+  {
+    "route": "/guides/us-region-vps-cost/",
+    "title": "US region VPS cost: checked list prices, region availability and the gaps we did not obtain",
+    "description": "A US-region view of the seven verified DigitalOcean list prices, how region availability is checked, and which regional inventory, regional price differences and other-provider US rates remain Not obtained.",
+    "body_file": "us-region-vps-cost.html",
+    "gap": "美区视图：US 区域已核实目录价与附加费；未核实区域清单/可购型号/区域差价及其他厂商美区价标 Not obtained",
+    "status": "published",
+    "checked": "2026-12-15T02:02:19+00:00",
+    "notes": "Round 1 article 8. Seven DigitalOcean Basic Regular USD list prices and hourly rates reused from the 2026-12-15 verified snapshot; region availability schema cited from the authenticated /v2/regions reference (public page gives schema and one example only). Live US data-center list, per-region available sizes, regional price difference and other-provider US-region rates labelled Not obtained; older non-US/EUR observations kept their own scope and are not converted to USD."
   }
 ]

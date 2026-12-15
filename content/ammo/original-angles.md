@@ -10,3 +10,4 @@ Angles our site can own, anchored to official docs and labelled calculations.
 - Evidence-first: every fact links to a named official section and check date.
 - Gap-first: write what catalogs omit, not another price card.
 - Payment-timing arithmetic: split the monthly outflow stream from the upfront prepay, and keep prepaid balance, service term and renewal drop-off as separate lines.
+- Region-scope split: separate the catalog list price ladder from the per-region availability check (region available flag and that region's available sizes); do not read the price table as a region inventory.

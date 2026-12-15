@@ -16,3 +16,4 @@ One question per block (or several blocks per article). Answer in the first scre
 - [ ] Do free VPS tiers stop working under what limits?
 - [ ] Does the OS license add a separate VPS charge?
 - [ ] What taxes can appear on a VPS invoice?
+- [x] Are prices the same in a US region? — Published: /guides/us-region-vps-cost/

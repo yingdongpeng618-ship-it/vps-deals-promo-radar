@@ -26,3 +26,5 @@ Daily loop appends searched/observed phrases here. One article may target one ph
 - prepaid VPS vs monthly billing cash flow
 - VPS renewal price after a promotional term
 - does an unused prepaid VPS balance get refunded
+- are VPS prices different between data center regions
+- is a chosen VPS plan available in the US region I want

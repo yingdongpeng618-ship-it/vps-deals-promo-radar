@@ -11,5 +11,6 @@ Seed of real-user style concerns to answer in plain English. Keep the user's fra
 - "Should I pay monthly or annually, and what happens at renewal?"
 - "How much RAM do I actually need for this kind of site?"
 - "Are prices the same in a US region?"
+- "Will the plan I picked actually be available in the US data center I want?"
 - "What happens to the free tier if usage grows?"
 - "If I prepay for a year and cancel early, do I get the leftover balance back?"
