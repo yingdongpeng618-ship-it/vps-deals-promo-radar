@@ -21,7 +21,7 @@ from linode_article import publish_linode_articles
 from lightsail_article import publish_lightsail_articles
 from hetzner_article import publish_hetzner, publish_pricing_index
 from oracle_article import publish_oracle, CHECKED as ORACLE_CHECKED
-from daily_article import publish_daily_articles
+from daily_article import publish_daily_articles, publish_guides_index
 from agent_discovery import build_agent_layer
 
 def esc(x): return html.escape(str(x), quote=True)
@@ -146,6 +146,9 @@ def build(config_path=None, output=None):
     pages.append(publish_hetzner(out,cfg))
     pages.append(publish_oracle(out,cfg))
     pages.append(publish_pricing_index(out,cfg,extra=('/oracle-cloud-free-tier/','Oracle Cloud free tier'),updated=ORACLE_CHECKED))
+    guides_index = publish_guides_index(out, cfg)
+    if guides_index:
+        pages.append(guides_index)
     pages.extend(publish_daily_articles(out,cfg))
     entries = ''.join('<url><loc>'+xml_escape(url(path))+'</loc><lastmod>'+xml_escape(date)+'</lastmod></url>' for path,date in pages) if base else ''
     (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+entries+'</urlset>',encoding='utf-8')
