@@ -1,0 +1,62 @@
+<h1>VPS cost questions answered: transfer, backups, block storage, IPv4, OS license and tax</h1>
+<p>Most VPS bill surprises come from six lines the headline monthly price does not settle: outbound transfer, backups, attached block storage, the public IPv4 address, the operating-system image, and tax. On the checked DigitalOcean records, outbound transfer overage is <strong>$0.01 per GiB</strong> after a team-level pooled allowance; backups are either <strong>20% weekly / 30% daily</strong> of the Droplet cost or a usage-based GiB rate from <strong>$0.01 to $0.04 per GiB-month</strong> depending on frequency; standard block storage is <strong>$0.10 per GiB-month</strong> and keeps accruing even when detached; bundled plans include one IPv4 while v5 configurations bill it as a separate introductory line; and the listed Linux and one-click images add no separate OS license, while Windows and other provider license fees were <strong>Not obtained</strong>. Tax is added by account location and no tax-inclusive total was obtained. Each answer below keeps its own source date and links to the guide that works the full arithmetic.</p>
+<p>This is a quick-answer index, not a second price ladder. The compute monthly cells are the same verified DigitalOcean Basic Regular observations used across this site; this page focuses on the per-unit add-on rules. Quantities in any formula are yours to insert; the examples are labelled calculations, not invoices. Provider rates outside DigitalOcean and the older Akamai/Linode observation are marked with their own check date or <strong>Not obtained</strong>.</p>
+
+<h2>How is outbound transfer charged after the included allowance?</h2>
+<p>For the checked DigitalOcean Droplets, inbound transfer is free and outbound transfer beyond the included amount is billed at <strong>$0.01 per GiB</strong>. The allowance is pooled across the team's Droplets rather than counted independently per machine, accrued transfer does not roll over between months, and it cannot be moved between teams. Traffic dropped by a DigitalOcean firewall rule is not billed as outbound transfer. The pool and projection are shown on the team billing transfer page, which updates daily.</p>
+<p>The overage rate alone does not tell you whether upgrading to a larger plan is cheaper than paying excess transfer, because each adjacent plan also raises the included allowance and the monthly cap. The break-even outbound amount between neighbouring Basic Regular sizes is solved from those three official cells on the <a href="/guides/vps-bandwidth-overage-cost/">bandwidth overage break-even guide</a>.</p>
+
+<h2>Are backups billed on top of the compute plan?</h2>
+<p>Yes. DigitalOcean documents two backup families, and you choose one rather than stacking both.</p>
+<ul>
+<li><strong>Basic percentage plans.</strong> Weekly backups add <strong>20.0%</strong> of the Droplet's cost for that month; daily backups add <strong>30.0%</strong>. Because the charge follows the Droplet's total cost in the month, a Droplet destroyed part-way through its first month can be charged less than a full month's percentage.</li>
+<li><strong>Usage-based plans.</strong> These add a flat rate per GiB of the backup's restorable file size, by frequency: weekly <strong>$0.04</strong>, daily <strong>$0.03</strong>, every 12 hours <strong>$0.02</strong>, every 6 hours <strong>$0.015</strong>, and every 4 hours <strong>$0.01</strong> per GiB per month. The monthly estimate is therefore <code>restorable GiB &times; the frequency rate</code>, not a percentage of compute.</li>
+</ul>
+<p>The usage-based GiB figure is the backup's restorable size under that plan's retention, not necessarily the allocated disk size; compression, retention and frequency change it, and this page does not estimate a compression ratio. The percentage method and a labelled two-product subtotal are worked on the <a href="/guides/vps-price-extra-fees/">extra fees beyond the base price guide</a>. Confirm the current plan options in the backup pricing documentation and checkout, because the public marketing table summarises the usage-based family as starting at the lowest per-GiB rate while the documentation lists each frequency separately.</p>
+
+<h2>How much does extra block storage cost, and does it stop when I delete the server?</h2>
+<p>Standard DigitalOcean block volumes are <strong>$0.10 per GiB per month</strong>, range from 1 GiB to 16,384 GiB (16 TiB), and accrue hourly for as long as the volume exists. Two lifecycle points matter for cost: a volume is charged whether or not it is attached to a Droplet, and deleting the Droplet does not automatically delete a separately created volume. The volume must be destroyed to stop its storage charge. High-performance volumes were listed as free during private preview at the source date, which is a temporary preview term rather than a standing price.</p>
+<p>The same detached-resource rule applies to retained snapshots: the checked snapshot rate was <strong>$0.06 per GB-month</strong>, and images kept after the instance is gone continue to bill until deleted. A full labelled example with a 50 GiB volume and a 20 GB snapshot is on the <a href="/guides/vps-price-extra-fees/">extra fees guide</a>. The state-by-state billing difference between powering off and destroying the compute itself is on the <a href="/guides/vps-hourly-billing-cap-shutdown-deletion/">hourly billing, shutdown and deletion guide</a>.</p>
+
+<h2>Is a public IPv4 address included?</h2>
+<p>For bundled DigitalOcean plans, one public IPv4 address is included at no extra charge. For v5 configurations, public IPv4 addresses are billed separately from the compute configuration and appear as their own invoice line; the documented introductory line-item price was <strong>$0.00</strong> and is stated as subject to change under the terms of service. These are two different treatments, so an IPv4 line on a newer v5 bill is not the same as a missing inclusion on a bundled plan.</p>
+<p>IPv4 treatment for other providers was <strong>Not obtained</strong> in this check. The region and availability caveat, including why a catalog price is not a quote for a specific data center, is on the <a href="/guides/us-region-vps-cost/">US-region cost and availability guide</a>.</p>
+
+<h2>Does the operating-system license add a separate VPS charge?</h2>
+<p>On the DigitalOcean pricing records read for this page, Droplets are Linux-based virtual machines and the listed images are Linux distributions such as Ubuntu, Debian and Fedora, plus pre-configured one-click applications. The pricing FAQ states that one-click applications charge for the underlying compute only; no separate operating-system license line was listed for those images. The public Droplet pricing and billing documentation read here did not list a Windows Server license add-on, and DigitalOcean's current self-serve Droplet catalog presented Linux images rather than a Windows option.</p>
+<p>A Windows or other commercial OS license on providers that offer it, and any per-month or per-core license uplift, was <strong>Not obtained</strong> for this check. Do not fold an unverified license fee into a Linux comparison, and confirm the image and its license at the provider's checkout. Managed services, control-panel licenses and vendor support tiers were likewise <strong>Not obtained</strong>.</p>
+
+<h2>What taxes can appear on a VPS invoice?</h2>
+<p>The published price cells are pre-tax list prices. DigitalOcean applies tax according to the team's tax location, and the exact tax type, rate and whether a reverse-charge or exemption applies depend on the account's registered location and tax status. A tax-inclusive checkout total, account-specific credits and the final rounded invoice amount were <strong>Not obtained</strong> from public pricing pages, which do not know the buyer's tax location.</p>
+<p>For a cash-flow comparison, keep tax and credits outside the reproducible compute arithmetic and add them only from your own checkout or invoice. The monthly versus prepaid timing split, including renewal drop-off, is on the <a href="/guides/monthly-vs-annual-vps-prepayment/">monthly versus yearly payment guide</a>.</p>
+
+<h2>A 30-second invoice-line check</h2>
+<p>When a first invoice is higher than the plan page, match it against these lines in order rather than assuming the base price changed:</p>
+<ol>
+<li><strong>Compute hours and cap.</strong> Confirm the instance ran for the billed state and period; a powered-off reserved Droplet still accrues, and destruction is what ends compute billing.</li>
+<li><strong>Transfer pool.</strong> Compare team-wide outbound use against the pooled allowance; overage is the excess GiB times the per-GiB rate, not each machine's isolated allowance.</li>
+<li><strong>Backups.</strong> Check whether the line is a percentage of that month's Droplet cost or a usage-based GiB charge, and which frequency and retention plan is active.</li>
+<li><strong>Retained storage.</strong> Look for detached volumes, snapshots and custom images; these survive Droplet deletion and bill until removed.</li>
+<li><strong>Network extras.</strong> Separate the bundled or introductory IPv4 treatment from floating IPs, and check any additional IPv4 lines.</li>
+<li><strong>Image, support and tax.</strong> Identify any licensed OS, managed service or support tier, then add location-based tax and subtract only credits actually shown on the account.</li>
+</ol>
+<p>If a line cannot be mapped to one of these categories or to an official document, treat it as an account-specific charge and confirm it with the provider's billing support rather than estimating it from a competitor's invoice.</p>
+
+<h2>What was not obtained</h2>
+<ul>
+<li>Windows, RHEL or other commercial OS license fees, and managed-service or control-panel add-on prices, for DigitalOcean and other providers: <strong>Not obtained</strong>.</li>
+<li>IPv4 surcharges, backup usage rates and block-storage unit prices for Vultr, Hetzner, Akamai/Linode current terms, Hostinger, Azure and AWS Lightsail in this same check; the older Akamai/Linode block and transfer observations retain their 2026-11-13 check date and scope.</li>
+<li>Tax rates by jurisdiction, tax-inclusive totals, account credits, promo renewal amounts and final invoice rounding: <strong>Not obtained</strong>.</li>
+<li>Backup compression ratios, restorable-size estimates for a specific workload, and measured transfer or storage usage: <strong>Not obtained</strong>; the formulas accept the actual GiB values from the account.</li>
+<li>Monthly search volume, keyword difficulty and bid estimates for the target question set: <strong>Not obtained</strong>.</li>
+</ul>
+
+<h2>Sources and check dates</h2>
+<ul>
+<li><a href="https://docs.digitalocean.com/products/droplets/details/pricing/">DigitalOcean Droplet Pricing: per-second billing, bundled cap, bandwidth overage and pooling, v5 IPv4 line (document last verified 17 Nov 2026; read 2026-12-16).</a></li>
+<li><a href="https://docs.digitalocean.com/products/backups/details/pricing/">DigitalOcean Backups Pricing: Basic 20%/30% and usage-based per-GiB frequency table (document last verified 9 Mar 2026; read 2026-12-16).</a></li>
+<li><a href="https://docs.digitalocean.com/products/volumes/details/pricing/">DigitalOcean Volume Pricing: $0.10/GiB-month, size range, hourly accrual and detached-volume billing (document last verified 11 Nov 2026; read 2026-12-16).</a></li>
+<li><a href="https://www.digitalocean.com/pricing/droplets">DigitalOcean Droplet pricing and FAQ: Linux images, one-click applications charged for underlying compute, snapshot rate and backup summary (read 2026-12-16).</a></li>
+<li><a href="https://docs.digitalocean.com/platform/billing/taxes/">DigitalOcean tax information by country: tax applied by team location (read in the 2026-12-15 region check and reused with that scope).</a></li>
+</ul>
+<p><a href="/">Home</a> · <a href="/compare/">Compare published plans</a> · <a href="/guides/vps-price-extra-fees/">Extra fees beyond the base price</a> · <a href="/guides/vps-bandwidth-overage-cost/">Bandwidth overage break-even</a> · <a href="/guides/vps-hourly-billing-cap-shutdown-deletion/">Hourly billing, shutdown and deletion</a></p>

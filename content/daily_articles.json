@@ -78,5 +78,15 @@
     "status": "published",
     "checked": "2026-12-15T02:02:19+00:00",
     "notes": "Round 1 article 8. Seven DigitalOcean Basic Regular USD list prices and hourly rates reused from the 2026-12-15 verified snapshot; region availability schema cited from the authenticated /v2/regions reference (public page gives schema and one example only). Live US data-center list, per-region available sizes, regional price difference and other-provider US-region rates labelled Not obtained; older non-US/EUR observations kept their own scope and are not converted to USD."
+  },
+  {
+    "route": "/guides/vps-cost-questions/",
+    "title": "VPS cost questions answered: transfer, backups, block storage, IPv4, license and tax",
+    "description": "Direct answers to the VPS cost questions left out of a headline price: outbound overage, percentage versus usage-based backups, detached block storage, IPv4 treatment, OS license and location tax, with checked DigitalOcean unit rates and links to the full calculations.",
+    "body_file": "vps-cost-questions.html",
+    "gap": "缺口7 Cost-style Q&A blocks：transfer/backup/block storage/IPv4/OS license/tax 逐问直接答案块，新增 usage-based backup 分档与 detached volume 计费核实，深度算术内链既有专文",
+    "status": "published",
+    "checked": "2026-12-16T02:01:38+00:00",
+    "notes": "Round 1 article 9 (queue #7 Q&A blocks). Reuses DO bandwidth $0.01/GiB and bundled/v5 IPv4 wording (Droplet Pricing doc last verified 17 Nov 2026); adds usage-based backup per-GiB frequency table (Backups Pricing doc last verified 9 Mar 2026) and Standard volume $0.10/GiB-month plus detached/non-attached accrual (Volume Pricing doc last verified 11 Nov 2026), all read 2026-12-16. OS answer limited to observed Linux/one-click catalog with compute-only charge; Windows/commercial license, other-provider add-on rates, tax-inclusive totals, backup compression and usage estimates Not obtained. Older Akamai/Linode unit observation keeps 2026-11-13 scope. No competitor text copied."
   }
 ]
