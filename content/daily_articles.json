@@ -88,5 +88,15 @@
     "status": "published",
     "checked": "2026-12-16T02:01:38+00:00",
     "notes": "Round 1 article 9 (queue #7 Q&A blocks). Reuses DO bandwidth $0.01/GiB and bundled/v5 IPv4 wording (Droplet Pricing doc last verified 17 Nov 2026); adds usage-based backup per-GiB frequency table (Backups Pricing doc last verified 9 Mar 2026) and Standard volume $0.10/GiB-month plus detached/non-attached accrual (Volume Pricing doc last verified 11 Nov 2026), all read 2026-12-16. OS answer limited to observed Linux/one-click catalog with compute-only charge; Windows/commercial license, other-provider add-on rates, tax-inclusive totals, backup compression and usage estimates Not obtained. Older Akamai/Linode unit observation keeps 2026-11-13 scope. No competitor text copied."
+  },
+  {
+    "route": "/guides/free-vps-paid-entry-limits/",
+    "title": "Free VPS limits before a paid plan: reclamation, trial expiry and the paid entry floor",
+    "description": "When an Oracle Always Free VPS actually stops: idle reclamation, trial expiry, over-limit A1 deletion and abandoned accounts; what upgrading changes, plus a verified paid entry price reference.",
+    "body_file": "free-vps-paid-entry-limits.html",
+    "gap": "缺口8 Free tier→paid entry：免费终止的四个独立时钟（7天空闲回收/30天试用与宽限/超额A1 30天删除/30天废弃账户）、升级后免费额度保留但超额计量且不可降级、升级前清单；Oracle 付费单价 Not obtained，付费锚点仅用本站 DO 已核实入口三档并明确跨厂商",
+    "status": "published",
+    "checked": "2026-12-17T02:00:41+00:00",
+    "notes": "Round 1 article 10 (queue #8 Free tier to paid entry). Oracle docs re-fetched 2026-12-17: Always Free Resources (1500/9000 A1 hours, 200GB+5 backups, 10TB egress, idle p95 tests, home-region volume billing, compartment quotas), Free Tier overview updated 2026-06-29 ($300/30d, A1 over-limit disable+delete 30d, upgrade path), FAQ (30d abandoned accounts, no downgrade, PAYG no minimum, trial grace/deletion, no SLA/support free-only, card auth hold). A1 744h arithmetic is labeled authored calc and Oracle overage unit rates remain Not obtained (price list/cost estimator account-gated JS). Paid floor is DigitalOcean-only from data/offers.json fetched 2026-12-16T21:17:03Z: 512MiB $4.00/$0.00595, 1GiB $6.00/$0.00893, 2GiB $12.00/$0.01786; not an Oracle upgrade quote. Differs from existing /oracle-cloud-free-tier/ provider page by focusing on transition clocks, upgrade mechanics and cross-provider paid entry. No competitor text copied."
   }
 ]

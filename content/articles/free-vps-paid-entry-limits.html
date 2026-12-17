@@ -1,0 +1,94 @@
+<h1>Free VPS limits before a paid plan: when the $0 tier stops covering the bill</h1>
+<p>A free VPS does not usually convert to a paid bill at one single moment. For the Oracle Cloud Free Tier records checked on 2026-12-17, the $0 Always Free allowance survives an account upgrade and covers eligible resources in the home region for the life of the account, but four separate clocks can still stop a machine: the 7-day idle-reclamation test, the 30-day trial-credit window and its post-trial grace process, the 30-day deletion rule for over-limit Ampere A1 allocations after the trial, and the abandoned-account rule after 30 days without activity. Upgrading is one-way and over-limit metered usage can then be billed; Oracle's current paid A1, storage and transfer unit prices were <strong>Not obtained</strong> in this check. As a verified cross-provider entry-cost reference, the smallest DigitalOcean Basic Regular snapshot cell on this site was <strong>$4.00 per month</strong> (512 MiB RAM, 10 GiB disk, 500 GiB transfer), with the usual backup, transfer-overage, block-storage and tax extras still separate.</p>
+<p>This guide is the transition map: which limit ends which kind of free resource, what upgrading changes, and what a paid entry server starts at on a provider this site tracks with readable list cells. The full Oracle quota table and the hour-budget arithmetic are on the dedicated <a href="/oracle-cloud-free-tier/">Oracle Cloud free tier limits and reclamation guide</a>; this page focuses on the move from free to paid entry rather than repeating every free service.</p>
+
+<h2>The four clocks that end a free machine</h2>
+<p>These rules run independently. Passing one does not reset the others, and none of them is a money charge by itself; their outcomes are reclamation, deletion or an upgrade decision.</p>
+<table>
+<thead>
+<tr><th>Clock</th><th>Trigger in the checked documentation</th><th>Documented outcome</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Idle compute reclamation</td>
+<td>Over a 7-day period: 95th-percentile CPU below 20%, network utilization below 20%, and, for A1 only, memory below 20%.</td>
+<td>Idle Always Free compute instances <strong>may be reclaimed</strong>. The exact notice period and whether the boot volume is retained were Not obtained; keep an independent backup.</td>
+</tr>
+<tr>
+<td>Trial credit and paid trial resources</td>
+<td>US$300 of credit for up to 30 days, ending earlier when exhausted. Paid resources created with trial credits are reclaimed unless the account is upgraded.</td>
+<td>The Free Tier FAQ describes a 30-day grace period after the trial end to upgrade, while also warning that trial instances and data are deleted after the grace process and that reclaimed resources cannot be restored; export data rather than relying on the grace window.</td>
+</tr>
+<tr>
+<td>Over-limit A1 after the trial</td>
+<td>More Ampere A1 capacity than the Always Free total of 2 OCPUs and 12 GB when the trial ends.</td>
+<td>All existing A1 instances are disabled and then deleted after 30 days unless the account is upgraded. Reduce the total A1 allocation to the free limit before the trial ends if you intend to remain free-only.</td>
+</tr>
+<tr>
+<td>Abandoned account</td>
+<td>Accounts idle for 30 days or more may be deemed abandoned.</td>
+<td>The Free Tier FAQ says they may become eligible for suspension or termination. This is an account-level rule, distinct from the 7-day VM idle test.</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: <a href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm">Always Free Resources, Compute idle-instance section</a>; <a href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm">Free Tier overview, When Your Trial Period Ends</a> (page updated 2026-06-29); <a href="https://www.oracle.com/cloud/free/faq/">Free Tier FAQ, eligibility and trial-expiry sections</a>. Read 2026-12-17.</p>
+
+<h2>What upgrading to paid actually changes</h2>
+<p>The checked overview and FAQ are explicit that upgrading is not the same as buying a new server:</p>
+<ul>
+<li><strong>Always Free resources remain free within their limits after upgrade.</strong> Oracle states that it does not charge for Always Free resources after an upgrade and bills only usage above the Always Free limits, for accounts on universal-credit paid pricing. The free designation is fixed when a resource is created and cannot be transferred to another machine.</li>
+<li><strong>The upgrade is not reversible.</strong> The FAQ says there is no option to downgrade back to a free-only account, although a paid account keeps access to the Always Free pool. Pay As You Go has no stated minimum spend or prepayment; Monthly Flex and sales-negotiated terms are a separate contact path with no public numeric quote obtained here.</li>
+<li><strong>Upgrading during the trial does not immediately start metered billing.</strong> Per the FAQ, an account upgraded while credits remain is not billed until the 30-day trial ends or the credits are exhausted, and billing start is announced by email. The sign-up card is an identity check with a temporary authorization hold, typically released within three to five days, rather than a charge absent an upgrade.</li>
+<li><strong>Spending guardrails are limited to what the documentation names.</strong> The Always Free documentation points to compartment quotas to control resource consumption. A specific budget-alert feature, threshold or notification guarantee was not verified in this check and is therefore not claimed.</li>
+<li><strong>Support changes with the account state.</strong> Always Free-only accounts use community support and are not eligible for Oracle Support service requests; paid accounts can open support tickets. Free resources also carry no service-level agreement.</li>
+</ul>
+<p>Because over-limit usage is metered only after the account is in a billable state, the free-to-paid decision is really a usage-quantity question. The A1 arithmetic below shows where the free resource-hour boundary sits; the unit price needed to turn the excess into an invoice was not obtained.</p>
+
+<h2>The A1 boundary in resource hours, not dollars</h2>
+<section data-authored-calculation="a1-hours">
+<p><strong>Our assumption:</strong> one A1 Flex instance keeps 2 OCPUs and 12 GB allocated for all 744 hours of a 31-day month, with no other A1 instances. CPU-hours = 2 &times; 744 = 1,488 against the published 1,500 OCPU-hour allowance, leaving 12; memory-hours = 12 &times; 744 = 8,928 against 9,000 GB-hours, leaving 72. This is a resource-budget calculation, not measured utilization or an availability guarantee.</p>
+<p><strong>Our assumption for a larger shape:</strong> a 4-OCPU, 24-GB allocation for the same 744 hours needs 2,976 OCPU-hours and 17,856 GB-hours, exceeding the free amounts by 1,476 OCPU-hours and 8,856 GB-hours. On a paid account the billable expression would be the applicable excess hours times Oracle's current per-OCPU-hour and per-GB-hour rates, plus separately priced storage, transfer and other services. Those current Oracle unit rates and the account-specific free-hour reconciliation were <strong>Not obtained</strong> from the public price-list read, so no Oracle dollar total is published here.</p>
+</section>
+<p>The same shared-pool logic applies to storage: 200 GB of boot and block volume combined and five volume backups in the home region. A volume created outside the home region incurs regular block-volume charges, and Oracle says it does not recommend mixing paid and Always Free volumes, even though a paid volume can be converted back to Always Free capacity when free space opens up. Always Free-eligible Linux images carry no license fee; an image outside that set requires a paid account or trial credit. Outbound transfer is documented at 10 TB per month, and a public IPv4 address is not mandatory for every instance. The detailed worked storage and idle-metric examples remain on the <a href="/oracle-cloud-free-tier/">Oracle free tier guide</a>.</p>
+
+<h2>Before you cross the boundary: a short checklist</h2>
+<ol>
+<li><strong>Decide free-only versus paid before the trial deadline.</strong> If staying free-only, reduce A1 to no more than 2 OCPUs and 12 GB and bring object storage under 20 GB; the documentation warns that over-limit object data at trial end can result in deletion of all objects in the bucket, not just the excess.</li>
+<li><strong>Export what reclamation could remove.</strong> Boot-volume retention after idle or trial deletion was not documented as guaranteed, and the FAQ makes data export the customer's responsibility. Treat the free instance as replaceable, not as backup.</li>
+<li><strong>Check region and capacity.</strong> Always Free compute and block volumes must be in the home region; an &ldquo;out of host capacity&rdquo; error is a stock shortage, not a price quote, and upgrading changes the available resource families without reserving the free shape.</li>
+<li><strong>Set the guardrails the console actually provides.</strong> Use compartment quotas where the documentation describes them, remove volumes and backups you do not need, and confirm whether retained block storage, snapshots or public IPs continue to meter after the compute is stopped. On providers that bill stopped compute, shutting down is not deletion; the state-cost difference is worked for DigitalOcean in the <a href="/guides/vps-hourly-billing-cap-shutdown-deletion/">shutdown versus deletion billing guide</a>.</li>
+<li><strong>Compare the paid floor separately from the free quota.</strong> If the workload needs guaranteed capacity, support or a larger shape, price the paid entry plan and its add-ons as a new decision rather than extrapolating from the free allowance.</li>
+</ol>
+
+<h2>What a verified paid entry VPS starts at on this site</h2>
+<p>This site's scraper tracks DigitalOcean Basic Regular list cells in US pricing; the 2026-12-16 21:17 UTC snapshot showed the first three entry configurations below. These are <strong>DigitalOcean compute list prices, not Oracle upgrade quotes</strong>, and availability must be confirmed at checkout.</p>
+<table>
+<thead>
+<tr><th>Memory</th><th>Disk</th><th>Included transfer</th><th>Monthly list cell</th><th>Hourly list cell</th></tr>
+</thead>
+<tbody>
+<tr><td>512 MiB</td><td>10 GiB</td><td>500 GiB</td><td>$4.00</td><td>$0.00595</td></tr>
+<tr><td>1 GiB</td><td>25 GiB</td><td>1,000 GiB</td><td>$6.00</td><td>$0.00893</td></tr>
+<tr><td>2 GiB</td><td>50 GiB</td><td>2,000 GiB</td><td>$12.00</td><td>$0.01786</td></tr>
+</tbody>
+</table>
+<p>The cells are per-second billed with the provider's bundled monthly cap described in the billing data; they exclude backups, transfer overage beyond the included pool, extra block storage, snapshots, OS or management fees where applicable, and tax. The per-unit add-on rates verified for DigitalOcean are collected in the <a href="/guides/vps-price-extra-fees/">extra-fees breakdown</a>, and the transfer overage break-even arithmetic is in the <a href="/guides/vps-bandwidth-overage-cost/">bandwidth guide</a>. A broader entry-tier density comparison across the providers this site has checked is on the <a href="/low-cost-vps-server/">low-cost VPS comparison</a>, and region availability caveats are in the <a href="/guides/us-region-vps-cost/">US-region cost guide</a>. Methodology and snapshot dates are on the <a href="/methodology/">methodology page</a>; published plans can be compared on the <a href="/compare/">comparison index</a>.</p>
+<p>For an Oracle Pay As You Go or Monthly Flex number, the inputs that remain missing are the selected A1 OCPU/memory rates, block-volume performance tier, outbound destination rates, Windows or other licensed-image fees, tax location and any account-specific credits. Oracle points to its public price list and cost estimator, but a reconciled current quote requires the account's own entitlement and estimator inputs; none was estimated here.</p>
+
+<h2>Not obtained in this check</h2>
+<ul>
+<li>Oracle paid A1 compute, block storage, outbound transfer, backup and support unit prices, and Monthly Flex discount terms.</li>
+<li>The exact idle-reclamation notice, recovery procedure and boot-volume retention for a reclaimed Always Free VM.</li>
+<li>Live home-region capacity, the complete region-by-shape matrix, and the selected image's true minimum boot size (the checked pages contain both a 47 GB minimum reference and a 50 GB default/minimum block-volume statement).</li>
+<li>Current free-tier terms for AWS, Google Cloud, Azure or other providers; this article's free-tier evidence is Oracle-only, and its paid cells are DigitalOcean-only.</li>
+<li>Tax-inclusive totals, account credits and final invoices; GSC/GA4 readings are outside this editorial check and were not estimated.</li>
+</ul>
+
+<h2>Sources and check dates</h2>
+<ul>
+<li><a href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm">Oracle Always Free Resources</a>: compute shapes and hours, idle tests, block storage and backups, home-region volumes, images, 10 TB outbound, compartment-quota note (read 2026-12-17).</li>
+<li><a href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm">Oracle Free Tier overview</a>: US$300/30-day trial, trial-end and A1 30-day deletion rule, upgrade entry point; page updated 2026-06-29 (read 2026-12-17).</li>
+<li><a href="https://www.oracle.com/cloud/free/faq/">Oracle Cloud Free Tier FAQ</a>: one-account rule, abandoned accounts, card authorization, support/SLA, upgrade and no-downgrade terms, grace and deletion, data export responsibility (read 2026-12-17).</li>
+<li>DigitalOcean Basic Regular cells from this site's <code>data/offers.json</code> snapshot fetched 2026-12-16T21:17:03+00:00; source pricing page linked from each offer record.</li>
+</ul>
+<p><a href="/">Home</a> · <a href="/oracle-cloud-free-tier/">Oracle free tier limits</a> · <a href="/low-cost-vps-server/">Entry VPS price comparison</a> · <a href="/guides/vps-price-extra-fees/">Price extras</a></p>

@@ -28,3 +28,6 @@ Daily loop appends searched/observed phrases here. One article may target one ph
 - does an unused prepaid VPS balance get refunded
 - are VPS prices different between data center regions
 - is a chosen VPS plan available in the US region I want
+- what happens when a free VPS trial ends
+- does upgrading an Oracle free account charge the card immediately
+- free VPS idle reclamation vs trial deletion difference

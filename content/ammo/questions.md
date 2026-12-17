@@ -13,7 +13,7 @@ One question per block (or several blocks per article). Answer in the first scre
 - [x] What size VPS fits a small blog? — Published: /guides/vps-cost-by-workload-shape/
 - [x] What size VPS fits a small game server? — Published: /guides/vps-cost-by-workload-shape/
 - [x] What size VPS fits a small database? — Published: /guides/vps-cost-by-workload-shape/
-- [ ] Do free VPS tiers stop working under what limits?
+- [x] Do free VPS tiers stop working under what limits? — Published: /guides/free-vps-paid-entry-limits/; provider deep dive: /oracle-cloud-free-tier/
 - [x] Does the OS license add a separate VPS charge? — FAQ: /guides/vps-cost-questions/
 - [x] What taxes can appear on a VPS invoice? — FAQ: /guides/vps-cost-questions/; deep dive: /guides/vps-price-extra-fees/
 - [x] Are prices the same in a US region? — Published: /guides/us-region-vps-cost/
