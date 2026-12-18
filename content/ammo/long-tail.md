@@ -31,3 +31,7 @@ Daily loop appends searched/observed phrases here. One article may target one ph
 - what happens when a free VPS trial ends
 - does upgrading an Oracle free account charge the card immediately
 - free VPS idle reclamation vs trial deletion difference
+- how much more does the next VPS plan cost per month
+- what does each VPS upgrade step add in RAM CPU disk and transfer
+- can I shrink a VPS disk after resizing upward
+- is it cheaper to add block storage or upgrade the compute plan

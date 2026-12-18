@@ -17,3 +17,5 @@ One question per block (or several blocks per article). Answer in the first scre
 - [x] Does the OS license add a separate VPS charge? — FAQ: /guides/vps-cost-questions/
 - [x] What taxes can appear on a VPS invoice? — FAQ: /guides/vps-cost-questions/; deep dive: /guides/vps-price-extra-fees/
 - [x] Are prices the same in a US region? — Published: /guides/us-region-vps-cost/
+- [x] How much does upgrading to the next VPS tier add per month? — Published: /guides/vps-upgrade-ladder/
+- [x] Can I downgrade after increasing the disk during a VPS resize? — Published: /guides/vps-upgrade-ladder/

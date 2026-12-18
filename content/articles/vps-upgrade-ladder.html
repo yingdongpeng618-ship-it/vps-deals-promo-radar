@@ -1,0 +1,120 @@
+<h1>VPS upgrade cost ladder: what each next tier adds in RAM, CPU, disk and transfer</h1>
+<p>Moving up one rung on DigitalOcean's seven verified Basic Regular plans is not priced as a uniform fee per GiB of RAM. In the site data snapshot used for this guide, the first adjacent move, from 512 MiB to 1 GiB, adds <strong>$2.00 per month</strong>; the next three moves add <strong>$6.00 each</strong>; and the final two add <strong>$24.00</strong> and <strong>$48.00</strong>. Those equal-dollar steps do not buy the same resources: one $6.00 move from the 2 GiB / 1 vCPU plan to the 2 GiB / 2 vCPU plan adds no RAM at all, while another $6.00 move adds 2 GiB of RAM. If percentage-based backups are enabled, the backup charge moves with the larger compute price, and an in-place disk increase cannot later be resized back to a smaller disk. Other providers' upgrade ladders, resize proration and target-size stock were <strong>Not obtained</strong>.</p>
+<p>This page is the adjacent-step view: the monthly and hourly delta between neighboring published plans, which bottleneck each step actually changes, and when a separate disk or transfer decision can be cheaper than changing compute size. It differs from the earlier <a href="/low-cost-vps-server/">per-GiB average unit table</a>, which divides each plan's full price by its total memory or disk; here we subtract one rung from the next. Workload fit is covered in the <a href="/guides/vps-cost-by-workload-shape/">VPS cost by workload guide</a>, and the transfer break-even calculation is separate in the <a href="/guides/vps-bandwidth-overage-cost/">bandwidth overage guide</a>.</p>
+
+<h2>The seven rungs and the six adjacent deltas</h2>
+<p>The cells below are the DigitalOcean Basic Regular monthly and hourly list prices parsed from the public pricing table. The source snapshot was fetched at <time datetime="2026-12-17T22:19:38Z">2026-12-17 22:19 UTC</time>; the daily pipeline re-ran the scraper on 2026-12-18 and the seven price and specification cells used here were unchanged. Hourly deltas are differences between the displayed rounded hourly cells, so they should not be multiplied as an exact invoice: usage is billed per second subject to the plan's monthly cap and minimum charge.</p>
+<table>
+<thead>
+<tr>
+<th>Adjacent plan change</th>
+<th>Added RAM</th>
+<th>Added vCPUs</th>
+<th>Added disk</th>
+<th>Added transfer</th>
+<th>Monthly delta</th>
+<th>Displayed hourly delta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>512 MiB / 10 GiB to 1 GiB / 25 GiB</td>
+<td>+0.5 GiB</td>
+<td>0</td>
+<td>+15 GiB</td>
+<td>+500 GiB</td>
+<td>+$2.00</td>
+<td>+$0.00298</td>
+</tr>
+<tr>
+<td>1 GiB / 25 GiB to 2 GiB / 50 GiB</td>
+<td>+1 GiB</td>
+<td>0</td>
+<td>+25 GiB</td>
+<td>+1,000 GiB</td>
+<td>+$6.00</td>
+<td>+$0.00893</td>
+</tr>
+<tr>
+<td>2 GiB / 1 vCPU / 50 GiB to 2 GiB / 2 vCPU / 60 GiB</td>
+<td>0 GiB</td>
+<td>+1</td>
+<td>+10 GiB</td>
+<td>+1,000 GiB</td>
+<td>+$6.00</td>
+<td>+$0.00893</td>
+</tr>
+<tr>
+<td>2 GiB / 2 vCPU / 60 GiB to 4 GiB / 2 vCPU / 80 GiB</td>
+<td>+2 GiB</td>
+<td>0</td>
+<td>+20 GiB</td>
+<td>+1,000 GiB</td>
+<td>+$6.00</td>
+<td>+$0.00892</td>
+</tr>
+<tr>
+<td>4 GiB / 2 vCPU / 80 GiB to 8 GiB / 4 vCPU / 160 GiB</td>
+<td>+4 GiB</td>
+<td>+2</td>
+<td>+80 GiB</td>
+<td>+1,000 GiB</td>
+<td>+$24.00</td>
+<td>+$0.03572</td>
+</tr>
+<tr>
+<td>8 GiB / 4 vCPU / 160 GiB to 16 GiB / 8 vCPU / 320 GiB</td>
+<td>+8 GiB</td>
+<td>+4</td>
+<td>+160 GiB</td>
+<td>+1,000 GiB</td>
+<td>+$48.00</td>
+<td>+$0.07143</td>
+</tr>
+</tbody>
+</table>
+<p>Across the full displayed ladder, the monthly list price rises from $4.00 to $96.00, a 24-fold increase, while memory and disk each rise 32-fold (0.5 to 16 GiB and 10 to 320 GiB), included transfer rises 12-fold (500 to 6,000 GiB), and vCPU count rises 8-fold (1 to 8). Those ratios describe this specific bundled family only; they are not a price-performance score and do not include dedicated-CPU, optimized, GPU or other product lines, whose rates were <strong>Not obtained</strong>.</p>
+<p>Source: <a href="https://www.digitalocean.com/pricing/droplets">DigitalOcean Droplet pricing table</a>, with model slugs and cells stored in this repository's <code>data/offers.json</code>. US list pricing is shown; regional availability and checkout-time stock must be confirmed in the control panel.</p>
+
+<h2>The same $6.00 step can address three different bottlenecks</h2>
+<p>The middle three moves are the clearest example of why &ldquo;cost per GiB of RAM&rdquo; cannot be read from an adjacent step. Each has a $6.00 monthly delta, but the resource that changes is different:</p>
+<ul>
+<li><strong>Memory-and-disk step:</strong> 1 GiB to 2 GiB keeps 1 vCPU and adds 1 GiB RAM, 25 GiB disk and 1,000 GiB transfer.</li>
+<li><strong>CPU-and-transfer step:</strong> the 2 GiB / 1 vCPU plan to the 2 GiB / 2 vCPU plan keeps memory at 2 GiB and adds one vCPU, 10 GiB disk and 1,000 GiB transfer. A server blocked on CPU workers can therefore need this rung even though the RAM number does not move.</li>
+<li><strong>Memory step with CPU fixed:</strong> the 2 vCPU / 2 GiB plan to the 2 vCPU / 4 GiB plan keeps 2 vCPUs and adds 2 GiB RAM, 20 GiB disk and 1,000 GiB transfer.</li>
+</ul>
+<section data-authored-calculation="bundled-delta-attribution">
+<p><strong>Our arithmetic, with an explicit limit:</strong> if the entire monthly price delta were assigned to the added RAM, the six moves would imply $4.00, $6.00, not applicable (0 GiB added), $3.00, $6.00 and $6.00 per added GiB-month. This is an attribution ceiling, not a RAM component price, because every delta also bundles CPU, disk and transfer changes. It must not be compared directly with a standalone block-storage GiB price or treated as the provider's memory rate card.</p>
+</section>
+<p>The practical reading is to identify the saturated resource before choosing a rung. Sustained memory pressure, CPU run-queue pressure, disk-full errors and transfer overage are different signals; the workload-to-shape mapping and upgrade signals are outlined in the <a href="/guides/vps-cost-by-workload-shape/">workload cost guide</a>.</p>
+
+<h2>Add-on lines that move when the compute rung moves</h2>
+<p>The compute delta is not always the whole bill delta. The following lines are documented separately and should be re-checked after a resize:</p>
+<ul>
+<li><strong>Percentage-based backups.</strong> The billing record attached to the tracked plans states that weekly basic backups add 20% and daily basic backups add 30% of the Droplet cost, with usage-based backup products priced differently. As a simple labeled illustration, a $6.00 compute increase corresponds to $1.20 per month at the weekly 20% rate or $1.80 at the daily 30% rate <em>if percentage-based backups remain enabled on the resized Droplet</em>. This is not an invoice quote: the actual backup product, protected size, frequency and usage-based billing determine the charge. The backup rate sources and the usage-based per-GiB table are collected in the <a href="/guides/vps-cost-questions/">VPS cost Q&amp;A page</a> and the <a href="/guides/vps-price-extra-fees/">excluded-fee breakdown</a>.</li>
+<li><strong>Transfer allowance and overage.</strong> Most adjacent rungs add 1,000 GiB of included outbound transfer; the first adds 500 GiB. The tracked overage rule is $0.01 per GiB for excess outbound transfer, with inbound transfer free and team-pool rules applying. Whether a larger plan beats paying overage depends on projected excess GiB; the adjacent-pair break-even calculation is in the <a href="/guides/vps-bandwidth-overage-cost/">bandwidth upgrade guide</a>.</li>
+<li><strong>IPv4 and tax.</strong> The observed billing note says one public IPv4 address is included for these bundled plans, while newer v5 terms differ; taxes are added according to the team tax location and the list cells are pre-tax. Neither line produces a universal upgrade delta, and tax-inclusive totals were <strong>Not obtained</strong>.</li>
+<li><strong>Pre-resize snapshots.</strong> DigitalOcean recommends a snapshot before resizing. A retained snapshot is a separate storage object; the resize documentation says it can be deleted after the resize is verified to avoid further billing. The current snapshot GiB-month rate should be read from the pricing page at resize time rather than inferred from this ladder.</li>
+</ul>
+
+<h2>When climbing the compute ladder is the wrong fix</h2>
+<p>An adjacent plan change adds a bundle, but some bottlenecks have a narrower add-on. The decision tree below uses only rates and rules already verified on this site:</p>
+<ol>
+<li><strong>Only disk is full, while RAM, CPU and transfer headroom remain.</strong> A standalone block volume can add capacity without changing the compute shape. The previously verified Standard volume rate was $0.10 per GiB-month, so an illustrative 10 GiB volume is $1.00 per month, but it does not add RAM, vCPUs or transfer. Volumes are billed for their existence even when detached, so unused attached or detached volumes should be removed; see the <a href="/guides/vps-price-extra-fees/">fee breakdown</a> for the detached-volume rule and its check date.</li>
+<li><strong>The surprise is outbound transfer, not compute utilization.</strong> Compare the $0.01 per GiB overage charge with the transfer allowance and price delta of the next rung. The break-even GiB differs by adjacent pair and is solved in the <a href="/guides/vps-bandwidth-overage-cost/">bandwidth overage guide</a>; a disk-only or memory-only complaint is not solved by that calculation.</li>
+<li><strong>CPU or RAM pressure is sustained and the current family supports the target size.</strong> An in-place resize is the relevant operation, subject to downtime, disk rules and target availability below.</li>
+<li><strong>The machine is stopped but still expected to be free.</strong> Resize downtime does not mean compute billing stops. On the tracked per-second, capped billing model, a powered-off Droplet can continue to accrue compute charges until it is destroyed; the state-cost matrix is in the <a href="/guides/vps-hourly-billing-cap-shutdown-deletion/">shutdown versus deletion guide</a>.</li>
+</ol>
+
+<h2>What an in-place resize changes operationally</h2>
+<p>DigitalOcean's resize documentation, last verified 4 December 2026, describes the mechanics that a price table does not show:</p>
+<ul>
+<li><strong>Power state and downtime.</strong> A bundled Droplet generally must be powered off before resizing; the API powers it down automatically. DigitalOcean estimates about one minute of downtime per GiB of used disk space, while noting that actual time is often shorter and that even CPU/RAM-only resizes can move the Droplet to a new hypervisor and transfer disk data over the network.</li>
+<li><strong>Disk growth is one-way.</strong> Disk size cannot be decreased, and a Droplet can only resize to a plan with equal or greater disk space. If the checkbox to keep storage fixed is selected for a CPU/RAM-only resize, the disk does not grow and the option to resize back to a smaller-disk plan is preserved; the documentation cautions that keeping the disk fixed does not reduce the plan price. If disk and CPU/RAM are resized together, the disk increase is permanent and a later move to a smaller-disk plan is blocked.</li>
+<li><strong>Family boundaries.</strong> A v5 configuration cannot be resized to or from a bundled plan; each family moves only within itself. The seven rungs in the table are bundled Basic Regular sizes and do not establish an upgrade path into a dedicated-CPU family.</li>
+<li><strong>Backup before the move.</strong> The documentation strongly recommends a snapshot because the Droplet may change hypervisors and filesystem changes during migration can lead to data loss. Delete the snapshot after successful verification if its storage is no longer needed.</li>
+</ul>
+<p>Source: <a href="https://docs.digitalocean.com/products/droplets/how-to/resize/">DigitalOcean, How to Resize Droplets for Vertical Scaling</a>. The exact prorated charge or credit timing for an in-month resize, the account-specific next bill, and whether each target size is available in a chosen region at the resize moment were <strong>Not obtained</strong> from public documentation and must be confirmed in the resize panel and billing invoice.</p>
+
+<h2>Scope and items not obtained</h2>
+<p>This article covers one provider family, DigitalOcean Basic Regular shared-CPU Droplets, in USD list pricing from the 2026-12-17/2026-12-18 observations. It does not establish adjacent-tier deltas for Vultr, Linode/Akamai, AWS Lightsail, Hetzner, Hostinger, Azure or other providers; those ladders require their own verified snapshots. Annual prepayment discounts, promotional renewal prices, taxes, credits, team-pool transfer rollover, regional price differences, dedicated and optimized CPU pricing, Windows or commercial licenses, and measured performance after a resize were not obtained here and are not estimated. For the tracked provider's broader plan and add-on context, see the <a href="/pricing/digitalocean/">DigitalOcean pricing notes</a>.</p>

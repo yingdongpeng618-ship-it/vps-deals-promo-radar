@@ -98,5 +98,15 @@
     "status": "published",
     "checked": "2026-12-17T02:00:41+00:00",
     "notes": "Round 1 article 10 (queue #8 Free tier to paid entry). Oracle docs re-fetched 2026-12-17: Always Free Resources (1500/9000 A1 hours, 200GB+5 backups, 10TB egress, idle p95 tests, home-region volume billing, compartment quotas), Free Tier overview updated 2026-06-29 ($300/30d, A1 over-limit disable+delete 30d, upgrade path), FAQ (30d abandoned accounts, no downgrade, PAYG no minimum, trial grace/deletion, no SLA/support free-only, card auth hold). A1 744h arithmetic is labeled authored calc and Oracle overage unit rates remain Not obtained (price list/cost estimator account-gated JS). Paid floor is DigitalOcean-only from data/offers.json fetched 2026-12-16T21:17:03Z: 512MiB $4.00/$0.00595, 1GiB $6.00/$0.00893, 2GiB $12.00/$0.01786; not an Oracle upgrade quote. Differs from existing /oracle-cloud-free-tier/ provider page by focusing on transition clocks, upgrade mechanics and cross-provider paid entry. No competitor text copied."
+  },
+  {
+    "route": "/guides/vps-upgrade-ladder/",
+    "title": "VPS upgrade cost ladder: adjacent RAM, CPU, disk and transfer deltas",
+    "description": "The six adjacent monthly and hourly price deltas across seven verified DigitalOcean Basic Regular plans, what each equal-dollar step actually adds, backup feedback, and when block storage or transfer overage beats resizing.",
+    "body_file": "vps-upgrade-ladder.html",
+    "gap": "缺口9 Upgrade ladder：同厂相邻档价格与规格变化（六对差额、捆绑规格不可拆 RAM 单价、备份百分比随档变动、磁盘不可逆与 resize 机制）",
+    "status": "published",
+    "checked": "2026-12-18T02:05:10+00:00",
+    "notes": "Round 1 article 11 (queue #9 Upgrade ladder). Seven DigitalOcean Basic Regular cells from data/offers.json snapshot 2026-12-17T22:19:38Z; scraper re-run 2026-12-18 left price/spec cells unchanged. Adjacent deltas and whole-delta RAM attribution are labeled authored arithmetic; attribution is an upper-bound bundle assignment, not a component RAM rate. Resize mechanics (power-off/downtime estimate, one-way disk growth, fixed-disk CPU/RAM resize and its price caveat, no v5/bundled cross-resize, snapshot recommendation/deletion) re-checked from official resize doc last verified 4 Dec 2026, fetched 2026-12-18. Backup 20%/30% and $0.01/GiB transfer overage and $0.10/GiB-month Standard volume reuse 2026-12-16 verified observations via existing internal guides; resize proration, target stock, tax-inclusive bill, other-provider and dedicated-tier ladders Not obtained. Differentiated from /low-cost-vps-server/ average unit table and /guides/vps-bandwidth-overage-cost/ break-even deep dive. No competitor text copied."
   }
 ]

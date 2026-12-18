@@ -14,3 +14,6 @@ Seed of real-user style concerns to answer in plain English. Keep the user's fra
 - "Will the plan I picked actually be available in the US data center I want?"
 - "What happens to the free tier if usage grows?"
 - "If I prepay for a year and cancel early, do I get the leftover balance back?"
+- "I keep clicking the next plan up — what am I actually paying extra for each step?"
+- "I enlarged the disk when I upgraded; can I ever move back to a smaller plan?"
+- "Only the disk is full — do I really need to pay for a bigger CPU/RAM tier?"
