@@ -152,7 +152,7 @@ def build(config_path=None, output=None):
     pages.extend(publish_daily_articles(out,cfg))
     entries = ''.join('<url><loc>'+xml_escape(url(path))+'</loc><lastmod>'+xml_escape(date)+'</lastmod></url>' for path,date in pages) if base else ''
     (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+entries+'</urlset>',encoding='utf-8')
-    (out/'_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Content-Security-Policy: default-src \'self\'; script-src \'self\' \'unsafe-inline\' https://www.googletagmanager.com; connect-src \'self\' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com; style-src \'self\'; img-src \'self\' data: https://*.google-analytics.com https://www.googletagmanager.com; frame-ancestors \'none\'\n',encoding='utf-8')
+    (out/'_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Content-Security-Policy: default-src \'self\'; script-src \'self\' \'unsafe-inline\' https://www.googletagmanager.com; connect-src \'self\' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com; style-src \'self\'; img-src \'self\' data: https://*.google-analytics.com https://www.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; frame-ancestors \'none\'\n',encoding='utf-8')
     from magazine_theme import apply_theme
     apply_theme(out,cfg,data,offers)
     agent_summary = build_agent_layer(out, cfg, data)

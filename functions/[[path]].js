@@ -22,6 +22,7 @@ const HTML_SECURITY_HEADERS = {
     "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; " +
     "connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com; " +
     "style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; " +
+    "frame-src https://www.youtube.com https://www.youtube-nocookie.com; " +
     "frame-ancestors 'none'",
 };
 
