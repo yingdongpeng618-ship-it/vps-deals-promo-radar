@@ -108,5 +108,15 @@
     "status": "published",
     "checked": "2026-12-18T02:05:10+00:00",
     "notes": "Round 1 article 11 (queue #9 Upgrade ladder). Seven DigitalOcean Basic Regular cells from data/offers.json snapshot 2026-12-17T22:19:38Z; scraper re-run 2026-12-18 left price/spec cells unchanged. Adjacent deltas and whole-delta RAM attribution are labeled authored arithmetic; attribution is an upper-bound bundle assignment, not a component RAM rate. Resize mechanics (power-off/downtime estimate, one-way disk growth, fixed-disk CPU/RAM resize and its price caveat, no v5/bundled cross-resize, snapshot recommendation/deletion) re-checked from official resize doc last verified 4 Dec 2026, fetched 2026-12-18. Backup 20%/30% and $0.01/GiB transfer overage and $0.10/GiB-month Standard volume reuse 2026-12-16 verified observations via existing internal guides; resize proration, target stock, tax-inclusive bill, other-provider and dedicated-tier ladders Not obtained. Differentiated from /low-cost-vps-server/ average unit table and /guides/vps-bandwidth-overage-cost/ break-even deep dive. No competitor text copied."
+  },
+  {
+    "route": "/guides/vps-price-comparison-table/",
+    "title": "VPS price comparison table: checked plans, add-ons and missing quotes",
+    "description": "A source-dated VPS price comparison ledger with low/high plan rows, Windows and cPanel add-ons, IPv4 and database fees, support plans, full collapsible tables and 29 Not obtained fields.",
+    "body_file": "vps-price-comparison-table.html",
+    "gap": "User-designated 2026-12-23 comparison page built from the 2026-12-22 251-row official VPS feed; distinct from the pipeline-generated /compare/ table and the entry-tier density article.",
+    "status": "published",
+    "checked": "2026-12-23T00:38:35+08:00",
+    "notes": "Generated from vps-cost-feed-2026-12-22.csv without new price retrieval, currency conversion, or estimated missing values. Contains 251 records: 216 numeric values, 6 official rules and 29 Not obtained fields. Internal linking limited to /compare/. Full source URL, locator and check date are repeated on each evidence row."
   }
 ]
