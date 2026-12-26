@@ -59,18 +59,22 @@
 /pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-4c-8gb,sao replacement USD: month / hour; monthly difference,$60.00,2026-12-26
 /pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-6c-16gb,sao replacement USD: month / hour; monthly difference,$120.00,2026-12-26
 /pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-8c-32gb,sao replacement USD: month / hour; monthly difference,$240.00,2026-12-26
-/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 1,Monthly price,$6.49,2026-12-26
-/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 2,Monthly price,$8.99,2026-12-26
-/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 4,Monthly price,$12.99,2026-12-26
-/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 8,Monthly price,$25.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month promotional monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 1,Promotional monthly equivalent,$6.49,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month promotional monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 2,Promotional monthly equivalent,$8.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month promotional monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 4,Promotional monthly equivalent,$12.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month promotional monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 8,Promotional monthly equivalent,$25.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,Renewal monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 1,Renewal monthly equivalent,$11.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,Renewal monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 2,Renewal monthly equivalent,$14.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,Renewal monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 4,Renewal monthly equivalent,$28.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,Renewal monthly equivalent (USD/month),"Promotional, regular and renewal prices",KVM 8,Renewal monthly equivalent,$49.99,2026-12-26
 /pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 1,"First payment, official",$155.76,2026-12-26
-/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 2,"First payment, official",$210.96,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 2,"First payment, official",$215.76,2026-12-26
 /pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 4,"First payment, official",$311.76,2026-12-26
 /pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 8,"First payment, official",$623.76,2026-12-26
-/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 1,"Cash paid including one renewal, estimate",$155.76,2026-12-26
-/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 2,"Cash paid including one renewal, estimate",$210.96,2026-12-26
-/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 4,"Cash paid including one renewal, estimate",$311.76,2026-12-26
-/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 8,"Cash paid including one renewal, estimate",$623.76,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 1,"Cash paid including one renewal, estimate",$443.52,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 2,"Cash paid including one renewal, estimate",$575.52,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 4,"Cash paid including one renewal, estimate","$1,007.52",2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 8,"Cash paid including one renewal, estimate","$1,823.52",2026-12-26
 /pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,512 MiB,USD/month cap,$4.00,2026-12-26
 /pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,1 GiB,USD/month cap,$6.00,2026-12-26
 /pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,2 GiB,USD/month cap,$12.00,2026-12-26
