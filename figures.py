@@ -106,10 +106,6 @@ def inject_figures(output):
         if html.count(anchor) != 1:
             raise SystemExit('figure anchor not unique on ' + route + ': ' + anchor)
         html = html.replace(anchor, _figure(spec['main'], True) + anchor, 1)
-        preload = ('<link rel="preload" as="image" fetchpriority="high" href="/assets/figures/'
-                   + spec['main'][0] + '">')
-        if html.count('</head>') == 1 and preload not in html:
-            html = html.replace('</head>', preload + '</head>', 1)
         aux = spec.get('aux')
         if aux:
             aux_anchor = aux[5]
