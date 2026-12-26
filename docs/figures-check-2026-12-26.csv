@@ -1,0 +1,137 @@
+﻿page,figure,plotted_series,page_table_heading,page_row,page_column,value_as_drawn,check_date
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Nanode 1 GB,Compute USD/mo cap,$5.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 2 GB,Compute USD/mo cap,$12.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 4 GB,Compute USD/mo cap,$24.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 8 GB,Compute USD/mo cap,$48.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 16 GB,Compute USD/mo cap,$96.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 32 GB,Compute USD/mo cap,$192.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 64 GB,Compute USD/mo cap,$384.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 96 GB,Compute USD/mo cap,$576.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 128 GB,Compute USD/mo cap,$768.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Compute cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 192 GB,Compute USD/mo cap,"$1,152.00",2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Nanode 1 GB,Backup USD/mo cap,$2.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 2 GB,Backup USD/mo cap,$2.50,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 4 GB,Backup USD/mo cap,$5.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 8 GB,Backup USD/mo cap,$10.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 16 GB,Backup USD/mo cap,$20.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 32 GB,Backup USD/mo cap,$40.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 64 GB,Backup USD/mo cap,$80.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 96 GB,Backup USD/mo cap,$120.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 128 GB,Backup USD/mo cap,$160.00,2026-12-26
+/pricing/linode/,linode-shared-cpu-monthly-vs-backup.webp,Instance-backup add-on cap (USD/month),North America Shared CPU: separate compute and backup rates,Linode 192 GB,Backup USD/mo cap,$240.00,2026-12-26
+/pricing/linode/,linode-monthly-bill-by-resource-state.webp,Modelled month total (USD),Shutdown and deletion (section text: $5 + $4 = $9),"Powered off, both retained",$5 compute + $4 volume (40 GB × $0.10),$9.00,2026-12-26
+/pricing/linode/,linode-monthly-bill-by-resource-state.webp,Modelled month total (USD),Shutdown and deletion (section text: $5 + $4 = $9),"Nanode deleted, volume kept",volume 40 GB × $0.10,$4.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-1c-0.5gb-free,Default monthly,$0.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-1c-0.5gb-v6,Default monthly,$2.50,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-1c-0.5gb,Default monthly,$3.50,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-1c-1gb,Default monthly,$5.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-1c-2gb,Default monthly,$10.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-2c-2gb,Default monthly,$15.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-2c-4gb,Default monthly,$20.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-4c-8gb,Default monthly,$40.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-6c-16gb,Default monthly,$80.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-8c-32gb,Default monthly,$160.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-16c-64gb,Default monthly,$320.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,Default monthly cap (USD/month),Complete vc2 Cloud Compute plans,vc2-24c-96gb,Default monthly,$640.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-1c-0.5gb-free,Backup addition on default monthly base,$0.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-1c-0.5gb-v6,Backup addition on default monthly base,$0.50,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-1c-0.5gb,Backup addition on default monthly base,$0.70,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-1c-1gb,Backup addition on default monthly base,$1.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-1c-2gb,Backup addition on default monthly base,$2.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-2c-2gb,Backup addition on default monthly base,$3.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-2c-4gb,Backup addition on default monthly base,$4.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-4c-8gb,Backup addition on default monthly base,$8.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-6c-16gb,Backup addition on default monthly base,$16.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-8c-32gb,Backup addition on default monthly base,$32.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-16c-64gb,Backup addition on default monthly base,$64.00,2026-12-26
+/pricing/vultr/,vultr-vc2-monthly-and-backup.webp,"Backup addition, 20% estimate (USD/month)",Complete vc2 Cloud Compute plans,vc2-24c-96gb,Backup addition on default monthly base,$128.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,Default monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-1c-1gb,Default USD: month / hour,$5.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,Default monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-1c-2gb,Default USD: month / hour,$10.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,Default monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-2c-2gb,Default USD: month / hour,$15.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,Default monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-2c-4gb,Default USD: month / hour,$20.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,Default monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-4c-8gb,Default USD: month / hour,$40.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,Default monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-6c-16gb,Default USD: month / hour,$80.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,Default monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-8c-32gb,Default USD: month / hour,$160.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-1c-1gb,sao replacement USD: month / hour; monthly difference,$7.50,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-1c-2gb,sao replacement USD: month / hour; monthly difference,$15.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-2c-2gb,sao replacement USD: month / hour; monthly difference,$22.50,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-2c-4gb,sao replacement USD: month / hour; monthly difference,$30.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-4c-8gb,sao replacement USD: month / hour; monthly difference,$60.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-6c-16gb,sao replacement USD: month / hour; monthly difference,$120.00,2026-12-26
+/pricing/vultr/,vultr-sao-replacement-monthly.webp,sao replacement monthly cap (USD/month),"Regional prices: replacement price, not an extra fee",vc2-8c-32gb,sao replacement USD: month / hour; monthly difference,$240.00,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 1,Monthly price,$6.49,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 2,Monthly price,$8.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 4,Monthly price,$12.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-kvm-monthly.webp,24-month prepaid equivalent (USD/month),Current KVM ladder and checked specifications,KVM 8,Monthly price,$25.99,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 1,"First payment, official",$155.76,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 2,"First payment, official",$210.96,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 4,"First payment, official",$311.76,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"First payment, official (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 8,"First payment, official",$623.76,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 1,"Cash paid including one renewal, estimate",$155.76,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 2,"Cash paid including one renewal, estimate",$210.96,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 4,"Cash paid including one renewal, estimate",$311.76,2026-12-26
+/pricing/hostinger-vps/,hostinger-prepaid-cash.webp,"Cash including one renewal, estimate (USD)",Cash-flow estimate: a renewal term is a whole prepaid purchase,KVM 8,"Cash paid including one renewal, estimate",$623.76,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,512 MiB,USD/month cap,$4.00,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,1 GiB,USD/month cap,$6.00,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,2 GiB,USD/month cap,$12.00,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,2 GiB,USD/month cap,$18.00,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,4 GiB,USD/month cap,$24.00,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,8 GiB,USD/month cap,$48.00,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Monthly cap (USD/month),Basic Regular plans: the price you are comparing,16 GiB,USD/month cap,$96.00,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Hourly rate (USD/hour),Basic Regular plans: the price you are comparing,512 MiB,USD/hour,0.00595,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Hourly rate (USD/hour),Basic Regular plans: the price you are comparing,1 GiB,USD/hour,0.00893,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Hourly rate (USD/hour),Basic Regular plans: the price you are comparing,2 GiB,USD/hour,0.01786,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Hourly rate (USD/hour),Basic Regular plans: the price you are comparing,2 GiB,USD/hour,0.02679,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Hourly rate (USD/hour),Basic Regular plans: the price you are comparing,4 GiB,USD/hour,0.03571,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Hourly rate (USD/hour),Basic Regular plans: the price you are comparing,8 GiB,USD/hour,0.07143,2026-12-26
+/pricing/digitalocean/,digitalocean-monthly-ladder.webp,Hourly rate (USD/hour),Basic Regular plans: the price you are comparing,16 GiB,USD/hour,0.14286,2026-12-26
+/pricing/digitalocean/,digitalocean-state-bill.webp,Resource subtotal (USD),"Off, destroyed, or fully cleaned up: follow the surviving resources",Powered off; all resources kept,Resource subtotal,$12.20,2026-12-26
+/pricing/digitalocean/,digitalocean-state-bill.webp,Resource subtotal (USD),"Off, destroyed, or fully cleaned up: follow the surviving resources",Droplet already destroyed; volume and snapshot kept,Resource subtotal,$6.20,2026-12-26
+/pricing/digitalocean/,digitalocean-state-bill.webp,Resource subtotal (USD),"Off, destroyed, or fully cleaned up: follow the surviving resources",All three resources already deleted,Resource subtotal,$0.00,2026-12-26
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CX (Cost-Optimized) full lineup,CX23,"EUR/month cap, IPv4 included",€5.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CX (Cost-Optimized) full lineup,CX33,"EUR/month cap, IPv4 included",€8.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CX (Cost-Optimized) full lineup,CX43,"EUR/month cap, IPv4 included",€16.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CX (Cost-Optimized) full lineup,CX53,"EUR/month cap, IPv4 included",€29.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX02,"EUR/month cap, IPv4 included",€5.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX12,"EUR/month cap, IPv4 included",€9.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX22,"EUR/month cap, IPv4 included",€16.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX32,"EUR/month cap, IPv4 included",€30.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX42,"EUR/month cap, IPv4 included",€59.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX52,"EUR/month cap, IPv4 included",€85.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX62,"EUR/month cap, IPv4 included",€110.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX11,"EUR/month cap, IPv4 included",€17.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX21,"EUR/month cap, IPv4 included",€32.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX31,"EUR/month cap, IPv4 included",€62.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX41,"EUR/month cap, IPv4 included",€120.99,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-full-lineup-monthly.webp,"CPX monthly cap (EUR/month, IPv4 included)",Hetzner Cloud pricing: CPX (Regular Performance) full lineup,CPX51,"EUR/month cap, IPv4 included",€238.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-same-sku-locations.webp,CPX02 monthly quote by location (EUR/month),"CPX: same SKU, different location and traffic allowance",CPX02,Monthly quote incl. IPv4,€5.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-same-sku-locations.webp,CPX02 monthly quote by location (EUR/month),"CPX: same SKU, different location and traffic allowance",CPX02,Monthly quote incl. IPv4,€6.49,2026-11-13 07:39 UTC
+/pricing/hetzner/,hetzner-same-sku-locations.webp,CPX02 monthly quote by location (EUR/month),"CPX: same SKU, different location and traffic allowance",CPX02,Monthly quote incl. IPv4,€7.99,2026-11-13 07:39 UTC
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv4 USD/month,Choose the networking type before comparing prices,0.5 GB / 512 MB (page labels),IPv4 USD/mo,$5.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv4 USD/month,Choose the networking type before comparing prices,1 GB,IPv4 USD/mo,$7.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv4 USD/month,Choose the networking type before comparing prices,2 GB,IPv4 USD/mo,$12.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv4 USD/month,Choose the networking type before comparing prices,4 GB,IPv4 USD/mo,$24.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv4 USD/month,Choose the networking type before comparing prices,8 GB,IPv4 USD/mo,$44.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv6-only USD/month,Choose the networking type before comparing prices,0.5 GB / 512 MB (page labels),IPv6-only USD/mo,$3.50,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv6-only USD/month,Choose the networking type before comparing prices,1 GB,IPv6-only USD/mo,$5.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv6-only USD/month,Choose the networking type before comparing prices,2 GB,IPv6-only USD/mo,$10.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv6-only USD/month,Choose the networking type before comparing prices,4 GB,IPv6-only USD/mo,$20.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-ipv4-vs-ipv6-monthly.webp,IPv6-only USD/month,Choose the networking type before comparing prices,8 GB,IPv6-only USD/mo,$40.00,as printed in the page table
+/pricing/aws-lightsail/,lightsail-state-bill.webp,Resource subtotal (USD),"After deletion: inspect the disk, snapshot and static IP separately",Running or stopped; IP stays attached,Resource subtotal,$12.20,as printed in the page table
+/pricing/aws-lightsail/,lightsail-state-bill.webp,Resource subtotal (USD),"After deletion: inspect the disk, snapshot and static IP separately","Instance deleted; disk, snapshots and detached IP retained",Resource subtotal,$8.80,as printed in the page table
+/pricing/aws-lightsail/,lightsail-state-bill.webp,Resource subtotal (USD),"After deletion: inspect the disk, snapshot and static IP separately",Detached IP released; disk and snapshots retained,Resource subtotal,$5.20,as printed in the page table
+/pricing/aws-lightsail/,lightsail-state-bill.webp,Resource subtotal (USD),"After deletion: inspect the disk, snapshot and static IP separately",All modelled resources deleted or released,Resource subtotal,$0.00,as printed in the page table
+/pricing/azure-virtual-server/,azure-power-state-730h.webp,730-hour compute scenario (USD),"Same VM, different power state: the bill does not stop everywhere",Running,730-hour state scenario: compute only,$70.08,as printed in the page table
+/pricing/azure-virtual-server/,azure-power-state-730h.webp,730-hour compute scenario (USD),"Same VM, different power state: the bill does not stop everywhere","Stopped, still allocated",730-hour state scenario: compute only,$70.08,as printed in the page table
+/pricing/azure-virtual-server/,azure-power-state-730h.webp,730-hour compute scenario (USD),"Same VM, different power state: the bill does not stop everywhere",Stopped and deallocated,730-hour state scenario: compute only,$0.00,as printed in the page table
+/pricing/azure-virtual-server/,azure-backup-meters.webp,Protected-instance unit (USD/month),Backup: protected-instance units and stored GB are separate,eastus / Consumption,Official unit rate,$10.00,as printed in the page table
+/pricing/azure-virtual-server/,azure-backup-meters.webp,Stored backup data (USD/month),Backup: protected-instance units and stored GB are separate,eastus / Consumption,Separate scenario calculation,$2.24,as printed in the page table
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario A: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,A,CPU p95,19%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario A: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,A,Network,19%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario A: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,A,Memory,19%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario B: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,B,CPU p95,21%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario B: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,B,Network,19%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario B: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,B,Memory,19%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario C: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,C,CPU p95,19%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario C: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,C,Network,19%,2026-12-26 06:42 UTC
+/oracle-cloud-free-tier/,oracle-a1-idle-threshold.webp,A1 scenario C: CPU p95 / Network / Memory (%),Idle reclamation: test the conditions together,C,Memory,21%,2026-12-26 06:42 UTC
