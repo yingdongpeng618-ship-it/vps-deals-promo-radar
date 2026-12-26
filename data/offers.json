@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-26T09:50:13+00:00",
+  "fetched_at": "2026-12-26T13:34:18+00:00",
   "providers": [
     {
       "id": "digitalocean",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "checked_at": "2026-12-26T09:50:13+00:00",
+      "checked_at": "2026-12-26T13:34:18+00:00",
       "status": "ok",
       "robots_url": "https://www.digitalocean.com/robots.txt",
       "robots_sha256": "d146d8d0a5b3edacea7428716b502abab71ec0c0f466275940a63e418b044bdb",
-      "source_sha256": "a93846be46bde884ee323c1dfbb35ac3bd248373dbf3463ed5cd7f59aa2d46a8",
+      "source_sha256": "c3e360ef0741b49ad2720f0fdfcb79123c72366cb491bc04db9bf493f066afcb",
       "offer_count": 7,
       "message": "Official price table parsed"
     }
@@ -24,7 +24,7 @@
       "period": "month",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-12-26T09:50:13+00:00",
+      "fetched_at": "2026-12-26T13:34:18+00:00",
       "kind": "standard",
       "region": "US pricing; confirm availability at checkout",
       "specs": {
@@ -74,7 +74,7 @@
       "period": "month",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-12-26T09:50:13+00:00",
+      "fetched_at": "2026-12-26T13:34:18+00:00",
       "kind": "standard",
       "region": "US pricing; confirm availability at checkout",
       "specs": {
@@ -124,7 +124,7 @@
       "period": "month",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-12-26T09:50:13+00:00",
+      "fetched_at": "2026-12-26T13:34:18+00:00",
       "kind": "standard",
       "region": "US pricing; confirm availability at checkout",
       "specs": {
@@ -174,7 +174,7 @@
       "period": "month",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-12-26T09:50:13+00:00",
+      "fetched_at": "2026-12-26T13:34:18+00:00",
       "kind": "standard",
       "region": "US pricing; confirm availability at checkout",
       "specs": {
@@ -224,7 +224,7 @@
       "period": "month",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-12-26T09:50:13+00:00",
+      "fetched_at": "2026-12-26T13:34:18+00:00",
       "kind": "standard",
       "region": "US pricing; confirm availability at checkout",
       "specs": {
@@ -274,7 +274,7 @@
       "period": "month",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-12-26T09:50:13+00:00",
+      "fetched_at": "2026-12-26T13:34:18+00:00",
       "kind": "standard",
       "region": "US pricing; confirm availability at checkout",
       "specs": {
@@ -324,7 +324,7 @@
       "period": "month",
       "offer_url": "https://www.digitalocean.com/pricing/droplets",
       "source_url": "https://www.digitalocean.com/pricing/droplets",
-      "fetched_at": "2026-12-26T09:50:13+00:00",
+      "fetched_at": "2026-12-26T13:34:18+00:00",
       "kind": "standard",
       "region": "US pricing; confirm availability at checkout",
       "specs": {
