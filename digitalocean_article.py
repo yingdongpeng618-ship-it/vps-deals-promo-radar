@@ -6,33 +6,95 @@ import json
 
 from config import ROOT
 
+EVIDENCE_PATH = ROOT / 'data' / 'digitalocean-basic-2026-12-27.json'
+EVIDENCE = json.loads(EVIDENCE_PATH.read_text(encoding='utf-8'))
+CHECKED = EVIDENCE['fetched_at']
+CHECKED_LABEL = EVIDENCE['checked_label']
+
+
+def _ladder_rows():
+    rows = []
+    for plan in EVIDENCE['plans']:
+        rows.append(
+            '<tr>'
+            f'<th scope="row">{escape(plan["model"])}</th>'
+            f'<td>{escape(plan["memory"])}</td>'
+            f'<td>{escape(plan["vcpu"])}</td>'
+            f'<td>{escape(plan["disk"])}</td>'
+            f'<td>{escape(plan["transfer"])}</td>'
+            f'<td>${escape(plan["hourly_price"])}</td>'
+            f'<td>${escape(plan["monthly_price"])}</td>'
+            '<td>Not obtained</td>'
+            '<td>2026-12-27</td>'
+            '</tr>'
+        )
+    return ''.join(rows)
+
+
+LADDER = (
+    '<h2>Current Basic Regular ladder, checked 2026-12-27</h2>'
+    f'<p>This ladder supplements the retained 2026-11-13 snapshot below. The official Basic Droplets → Regular table was read on <time datetime="{CHECKED}">{CHECKED_LABEL}</time>. RAM, vCPU, SSD and transfer come from that official table; annual or prepaid Droplet price is <strong>Not obtained</strong>, and no annual total is derived by multiplying the monthly price by twelve. Catalog rows do not establish live stock, regional availability, account credits or a tax-inclusive checkout quote.</p>'
+    '<div class="table-wrap" tabindex="0" role="region" aria-label="DigitalOcean Basic Regular current price ladder, scroll horizontally"><table>'
+    '<thead><tr><th scope="col">Plan</th><th scope="col">Memory</th><th scope="col">vCPU</th><th scope="col">Disk</th><th scope="col">Traffic</th><th scope="col">Hourly price</th><th scope="col">Monthly price</th><th scope="col">Annual price</th><th scope="col">Checked</th></tr></thead><tbody>'
+    + _ladder_rows() +
+    '</tbody></table></div>'
+    '<p>Source: <a href="https://www.digitalocean.com/pricing/droplets">DigitalOcean Droplet pricing, Basic Droplets → Regular CPU table</a>; <a href="./sources.json">timestamped source record</a>.</p>'
+)
+
+BILLING = (
+    '<h2>Billing boundaries: shutdown, traffic, storage and changes</h2>'
+    '<h3>Hourly cap, minimum unit and shutdown versus destruction</h3>'
+    '<p>Bundled CPU Droplets are billed per second, with a minimum charge of 60 seconds or USD 0.01, whichever is higher. Usage is capped at 672 hours (28 days) per monthly billing cycle. Billing begins when the Droplet is created and ends when it is destroyed. A powered-off bundled Droplet remains billable because its compute resources stay reserved on the hypervisor; shutting down the operating system is not destruction. Destroying the Droplet stops that Droplet\'s compute charge, but snapshots, volumes and volume snapshots selected separately are not destroyed by default, and retained associated resources continue to be billed.</p>'
+    '<p>Source: <a href="https://docs.digitalocean.com/products/droplets/details/pricing/">Droplet Pricing → Bundled CPU Droplet Billing</a>; <a href="https://docs.digitalocean.com/products/droplets/how-to/destroy/">Destroy a Droplet → associated-resource selection and retained-resource billing</a>.</p>'
+    '<h3>Excess outbound traffic</h3>'
+    '<p>Each Droplet plan includes free outbound data transfer; additional outbound transfer is billed at $0.01 per GiB, and inbound transfer is free. Transfer allowance and usage are pooled cumulatively at the team level, not metered per individual Droplet; accrued allowance does not roll over between months. A bundled Droplet accrues its allowance each second it exists, up to the 28-day maximum. The Droplet Transfer (Bandwidth) Overview in the team billing page shows usage and daily projections. The public bandwidth page does not state an overage spending cap; account remaining quota, purchased transfer and final invoice are <strong>Not obtained</strong>.</p>'
+    '<p>Source: <a href="https://docs.digitalocean.com/platform/billing/bandwidth/">Bandwidth Billing → Droplets, pooled allowance, no rollover and usage review</a>.</p>'
+    '<h3>Snapshots and automatic backups</h3>'
+    '<p>Manual Droplet snapshots are $0.06/GB per month; volume snapshots are $0.06/GiB per month, priced by snapshot size, with a $0.01 minimum charge for very small or short-lived snapshots. Beginning 1 January 2027, new and existing Droplet snapshot copies in additional regions are billed at the original snapshot price. Automatic Backups are a separate add-on: Basic Weekly adds 20% of the Droplet\'s monthly cost and Basic Daily adds 30%; usage-based Weekly is $0.04/GiB-month, Daily $0.03, every 12 hours $0.02, every 6 hours $0.015, and every 4 hours $0.01. Automated backups do not include attached volumes. After Droplet destruction, automated backups remain until their retention date: four weeks for weekly, seven days for daily, and a custom period for usage-based backups; they can be converted to a snapshot. A Standard volume is separately $0.10/GiB-month and is charged whether or not it is attached.</p>'
+    '<p>Source: <a href="https://docs.digitalocean.com/products/snapshots/details/pricing/">Snapshots Pricing</a>; <a href="https://docs.digitalocean.com/products/backups/details/pricing/">Backups Pricing → Basic Plans and Usage-Based Plans</a>; <a href="https://docs.digitalocean.com/products/backups/details/limits/">Backups Limits → volumes excluded from automated backups</a>; <a href="https://docs.digitalocean.com/products/volumes/details/pricing/">Volume Pricing</a>; <a href="https://docs.digitalocean.com/products/droplets/how-to/destroy/">Destroy a Droplet → retained automated backups and deletion dates</a>.</p>'
+    '<h3>Public terms and price changes</h3>'
+    '<p>The Terms of Service says users pay the applicable prices in the pricing and billing policies. DigitalOcean may change prices at any time by updating those policies or otherwise providing notice under the TOS; continuing to use the service on or after the change date means accepting the updated price. If the updated price is not accepted, the stated remedy is to deactivate the account and stop using the service. The public TOS does not state a fixed minimum advance-notice period for Basic Regular price changes; that period and a specific historical Basic Regular increase announcement are <strong>Not obtained</strong>. Taxes are separate, and pricing policies do not include taxes unless stated.</p>'
+    '<p>Source: <a href="https://www.digitalocean.com/legal/terms-of-service-agreement">Terms of Service Agreement → Section 6.1 prices and billing, Section 6.4 taxes</a>; <a href="https://docs.digitalocean.com/platform/billing/taxes/">Tax Information by Country</a>.</p>'
+)
+
+CURRENT_ANSWER = (
+    '<p>DigitalOcean Basic Regular Droplets list <strong>$4.00–$96.00 per month</strong> across the seven Regular shapes checked on 2026-12-27. The 512 MiB plan is $4.00/month ($0.00595/hour); the 16 GiB plan is $96.00/month ($0.14286/hour). A powered-off Droplet still reserves compute and stays billable until destroyed; excess team outbound transfer is $0.01/GiB. Annual or prepaid Droplet price is <strong>Not obtained</strong>; no annual total is derived by multiplying the monthly price by twelve. These are USD list rates before tax.</p>'
+)
+
 
 def publish_digitalocean_article(output, cfg):
     route = '/pricing/digitalocean/'
-    observation = OBSERVATION
-    checked = max(source['checked_at'] for source in observation['sources'])
-    assert all(source['status'] == 200 and source['robots_allowed'] for source in observation['sources'])
-    body = BODY
-    title = 'DigitalOcean pricing: monthly caps and retained resource costs | ' + cfg['brand']
-    description = 'Seven Basic Regular plans, with source-linked annual budgets, transfer and storage calculations, and charges after shutdown or deletion.'
+    checked = CHECKED
+    old_marker = '<h2>Basic Regular plans: the price you are comparing</h2>'
+    head, old_rest = BODY.split(old_marker, 1)
+    _, old_answer = head.split('<p>', 1)
+    old_answer = '<p>' + old_answer
+    historical_note = (
+        '<h2>Retained 2026-11-13 snapshot and earlier calculations</h2>'
+        '<p><em>Historical snapshot checked 2026-11-13 02:10 UTC. Its prices and scenarios are preserved for audit; do not read them as today\'s conclusion.</em></p>'
+    )
+    body = (
+        head.split('<p>', 1)[0] + CURRENT_ANSWER + LADDER + historical_note + old_answer
+        + old_marker + old_rest
+    )
+    body = body.replace('<h2>Who should use this price table?</h2>', BILLING + '<h2>Who should use this price table?</h2>', 1)
+    title = 'DigitalOcean pricing: Basic Regular ladder, transfer and backup boundaries | ' + cfg['brand']
+    description = 'Official-source DigitalOcean Basic Regular hourly and monthly rates, team transfer pool, snapshot and backup boundaries, shutdown-to-destroy billing, and public price-change terms.'
     url = cfg['base_url'] + route
-    schema = json.dumps({'@context': 'https://schema.org', '@graph': [{
-        '@type': 'Article', 'headline': 'DigitalOcean pricing', 'url': url,
-        'dateModified': checked, 'inLanguage': 'en-US',
-        'publisher': {'@type': 'Organization', 'name': cfg['brand']},
-    }]})
+    schema = json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'name': title, 'url': url, 'description': description, 'inLanguage': 'en-US', 'dateModified': checked}, ensure_ascii=False)
     document = Template((ROOT/'templates/base.html').read_text(encoding='utf-8')).substitute(
         title=escape(title), description=escape(description), brand=escape(cfg['brand']),
         canonical='<link rel="canonical" href="'+escape(url)+'">' if cfg['base_url'] else '<meta name="robots" content="noindex">',
         schema=schema, url=escape(url), image=escape(cfg['base_url']+'/assets/og.png'),
         asset_version='guide', body=body, repository=escape(cfg['repository_url']))
-    target = Path(output)/route.strip('/')/'index.html'
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(document, encoding='utf-8')
+    target = Path(output)/route.strip('/')
+    target.mkdir(parents=True, exist_ok=True)
+    (target/'index.html').write_text(document, encoding='utf-8')
+    (target/'sources.json').write_text(json.dumps(EVIDENCE, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     hub = Path(output)/'providers/digitalocean/index.html'
     if hub.exists():
         original = hub.read_text(encoding='utf-8')
-        link = '<section class="prose"><h2>Read the DigitalOcean pricing guide</h2><p><a href="/pricing/digitalocean/">Check annual budgets, transfer and storage charges, and costs after shutdown or deletion.</a></p></section>'
+        link = '<section class="prose"><h2>Read the DigitalOcean pricing guide</h2><p><a href="/pricing/digitalocean/">Check hourly caps, transfer, snapshot and backup boundaries, and costs after shutdown or destruction.</a></p></section>'
         hub.write_text(original.replace('</main>', link+'</main>', 1), encoding='utf-8')
     return route, checked
 

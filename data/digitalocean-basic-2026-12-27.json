@@ -1,0 +1,136 @@
+{
+  "provider": "digitalocean",
+  "catalog": "Basic Droplets → Regular CPU",
+  "source_url": "https://www.digitalocean.com/pricing/droplets",
+  "fetched_at": "2026-12-27T06:01:54+00:00",
+  "checked_label": "2026-12-27 06:01 UTC",
+  "source_sha256": "4919254762fdc9d0294ca60c19d98d8382bf4882019c6bd9ca7c35af25392d05",
+  "api": {
+    "endpoint": "https://api.digitalocean.com/v2/sizes",
+    "unauthenticated_status": 401,
+    "note": "The unauthenticated sizes request returned 401; this record uses the public pricing page and public documentation as official sources."
+  },
+  "plans": [
+    {
+      "model": "s-1vcpu-512mb-10gb",
+      "memory": "512 MiB",
+      "vcpu": "1 vCPU",
+      "disk": "10 GiB",
+      "transfer": "500 GiB",
+      "hourly_price": "0.00595",
+      "monthly_price": "4.00",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://www.digitalocean.com/pricing/droplets",
+      "model_url": "https://cloud.digitalocean.com/registrations/new?activation_redirect=%2Fdroplets%2Fnew%3Fsize%3Ds-1vcpu-512mb-10gb&redirect_url=%2Fdroplets%2Fnew%3Fsize%3Ds-1vcpu-512mb-10gb",
+      "checked_at": "2026-12-27T06:01:54+00:00"
+    },
+    {
+      "model": "s-1vcpu-1gb",
+      "memory": "1 GiB",
+      "vcpu": "1 vCPU",
+      "disk": "25 GiB",
+      "transfer": "1,000 GiB",
+      "hourly_price": "0.00893",
+      "monthly_price": "6.00",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://www.digitalocean.com/pricing/droplets",
+      "model_url": "https://cloud.digitalocean.com/registrations/new?activation_redirect=%2Fdroplets%2Fnew%3Fsize%3Ds-1vcpu-1gb&redirect_url=%2Fdroplets%2Fnew%3Fsize%3Ds-1vcpu-1gb",
+      "checked_at": "2026-12-27T06:01:54+00:00"
+    },
+    {
+      "model": "s-1vcpu-2gb",
+      "memory": "2 GiB",
+      "vcpu": "1 vCPU",
+      "disk": "50 GiB",
+      "transfer": "2,000 GiB",
+      "hourly_price": "0.01786",
+      "monthly_price": "12.00",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://www.digitalocean.com/pricing/droplets",
+      "model_url": "https://cloud.digitalocean.com/registrations/new?activation_redirect=%2Fdroplets%2Fnew%3Fsize%3Ds-1vcpu-2gb&redirect_url=%2Fdroplets%2Fnew%3Fsize%3Ds-1vcpu-2gb",
+      "checked_at": "2026-12-27T06:01:54+00:00"
+    },
+    {
+      "model": "s-2vcpu-2gb",
+      "memory": "2 GiB",
+      "vcpu": "2 vCPUs",
+      "disk": "60 GiB",
+      "transfer": "3,000 GiB",
+      "hourly_price": "0.02679",
+      "monthly_price": "18.00",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://www.digitalocean.com/pricing/droplets",
+      "model_url": "https://cloud.digitalocean.com/registrations/new?activation_redirect=%2Fdroplets%2Fnew%3Fsize%3Ds-2vcpu-2gb&redirect_url=%2Fdroplets%2Fnew%3Fsize%3Ds-2vcpu-2gb",
+      "checked_at": "2026-12-27T06:01:54+00:00"
+    },
+    {
+      "model": "s-2vcpu-4gb",
+      "memory": "4 GiB",
+      "vcpu": "2 vCPUs",
+      "disk": "80 GiB",
+      "transfer": "4,000 GiB",
+      "hourly_price": "0.03571",
+      "monthly_price": "24.00",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://www.digitalocean.com/pricing/droplets",
+      "model_url": "https://cloud.digitalocean.com/registrations/new?activation_redirect=%2Fdroplets%2Fnew%3Fsize%3Ds-2vcpu-4gb&redirect_url=%2Fdroplets%2Fnew%3Fsize%3Ds-2vcpu-4gb",
+      "checked_at": "2026-12-27T06:01:54+00:00"
+    },
+    {
+      "model": "s-4vcpu-8gb",
+      "memory": "8 GiB",
+      "vcpu": "4 vCPUs",
+      "disk": "160 GiB",
+      "transfer": "5,000 GiB",
+      "hourly_price": "0.07143",
+      "monthly_price": "48.00",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://www.digitalocean.com/pricing/droplets",
+      "model_url": "https://cloud.digitalocean.com/registrations/new?activation_redirect=%2Fdroplets%2Fnew%3Fsize%3Ds-4vcpu-8gb&redirect_url=%2Fdroplets%2Fnew%3Fsize%3Ds-4vcpu-8gb",
+      "checked_at": "2026-12-27T06:01:54+00:00"
+    },
+    {
+      "model": "s-8vcpu-16gb",
+      "memory": "16 GiB",
+      "vcpu": "8 vCPUs",
+      "disk": "320 GiB",
+      "transfer": "6,000 GiB",
+      "hourly_price": "0.14286",
+      "monthly_price": "96.00",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://www.digitalocean.com/pricing/droplets",
+      "model_url": "https://cloud.digitalocean.com/registrations/new?activation_redirect=%2Fdroplets%2Fnew%3Fsize%3Ds-8vcpu-16gb&redirect_url=%2Fdroplets%2Fnew%3Fsize%3Ds-8vcpu-16gb",
+      "checked_at": "2026-12-27T06:01:54+00:00"
+    }
+  ],
+  "billing_sources": [
+    "https://docs.digitalocean.com/products/droplets/details/pricing/",
+    "https://docs.digitalocean.com/products/droplets/how-to/destroy/",
+    "https://docs.digitalocean.com/platform/billing/bandwidth/",
+    "https://docs.digitalocean.com/products/snapshots/details/pricing/",
+    "https://docs.digitalocean.com/products/backups/details/pricing/",
+    "https://docs.digitalocean.com/products/backups/details/limits/",
+    "https://docs.digitalocean.com/products/volumes/details/pricing/",
+    "https://docs.digitalocean.com/platform/billing/taxes/",
+    "https://www.digitalocean.com/legal/terms-of-service-agreement"
+  ],
+  "historical_snapshot": {
+    "checked_at": "2026-11-13T02:10:12+00:00",
+    "note": "Retained prior deployed snapshot. The earlier body and calculations keep their own 2026-11-13 date; that date is historical and must not be read as today's conclusion."
+  },
+  "not_obtained": [
+    "Annual or prepaid Basic Regular list price",
+    "Tax-inclusive checkout total",
+    "Account-specific credits, eligibility or live regional inventory",
+    "Final invoice rounding",
+    "Fixed advance-notice period for list-price changes",
+    "Specific public Basic Regular price-increase announcement"
+  ]
+}
