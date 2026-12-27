@@ -83,7 +83,7 @@ SOURCES_JSON = json.dumps(
         "fetched_at": CHECKED,
         "all_records": EVIDENCE["all_records"],
         "type_counts": EVIDENCE["type_counts"],
-        "vc2_records": EVIDENCE["vc2_records"],
+        "vc2_records": len(EVIDENCE["plans"]),
         "plans": EVIDENCE["plans"],
         "historical_snapshot": {
             "fetched_at": "2026-11-12T10:42:48.327690+00:00",
