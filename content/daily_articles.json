@@ -118,5 +118,15 @@
     "status": "published",
     "checked": "2026-12-23T00:38:35+08:00",
     "notes": "Generated from vps-cost-feed-2026-12-22.csv without new price retrieval, currency conversion, or estimated missing values. Contains 251 records: 216 numeric values, 6 official rules and 29 Not obtained fields. Internal linking limited to /compare/. Full source URL, locator and check date are repeated on each evidence row."
+  },
+  {
+    "route": "/domain-renewal-price/",
+    "title": "Domain renewal price: .com first-year, renewal, increase and three-year total",
+    "description": "Official public .com domain renewal prices checked 2026-12-28: first-year, renewal, renewal increase and three-year total for Cloudflare, Porkbun and IONOS; registrars whose public renewal cell could not be read are marked Not obtained.",
+    "body_file": "domain-renewal-price.html",
+    "gap": "域名续费价簇：注册商首年价、续费价、涨幅与三年总成本逐行对照；续费 cost/fees 同义收进同页",
+    "status": "published",
+    "checked": "2026-12-28T03:12:23.465049+00:00",
+    "notes": "D1 domain renewal cluster. Three priced .com rows use public official registrar cells; blocked or cookie-gated registrars are labelled Not obtained. Three-year totals use first-year + renewal + renewal only."
   }
 ]
