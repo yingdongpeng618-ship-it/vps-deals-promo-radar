@@ -1,0 +1,255 @@
+{
+  "provider": "aws-lightsail",
+  "catalog": "Virtual servers → Linux/Unix → General Purpose → bundles with public IPv4 address",
+  "source_url": "https://aws.amazon.com/lightsail/pricing/",
+  "fetched_at": "2026-12-28T02:17:21+00:00",
+  "checked_label": "2026-12-28 02:17:21 UTC",
+  "source_sha256": "5c5574bba1077650b5ded02009ccd03a8a50edf12dd2297808ddbedafa1c8dd5",
+  "api": {
+    "endpoint": "https://lightsail.amazonaws.com/v2/bundles",
+    "status": "Not obtained in this run",
+    "note": "Unauthenticated bundle API check could not resolve the endpoint in this environment; this record uses the public pricing page and public AWS/Lightsail documentation only."
+  },
+  "scope_note": "Windows Server, IPv6-only, Memory Optimized, Compute Optimized, Lightsail for Research, managed databases, container services and object storage are outside this table.",
+  "plans": [
+    {
+      "model": "General Purpose · 0.5 GB",
+      "memory": "0.5 GB",
+      "vcpu": "2 vCPUs",
+      "disk": "20 GB",
+      "transfer": "1 TB",
+      "hourly_price": "0.0067",
+      "monthly_price": "5",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 1 GB",
+      "memory": "1 GB",
+      "vcpu": "2 vCPUs",
+      "disk": "40 GB",
+      "transfer": "2 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "7",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 2 GB",
+      "memory": "2 GB",
+      "vcpu": "2 vCPUs",
+      "disk": "60 GB",
+      "transfer": "3 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "12",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 4 GB",
+      "memory": "4 GB",
+      "vcpu": "2 vCPUs",
+      "disk": "80 GB",
+      "transfer": "4 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "24",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 8 GB",
+      "memory": "8 GB",
+      "vcpu": "2 vCPUs",
+      "disk": "160 GB",
+      "transfer": "5 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "44",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 16 GB",
+      "memory": "16 GB",
+      "vcpu": "4 vCPUs",
+      "disk": "320 GB",
+      "transfer": "6 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "84",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 32 GB",
+      "memory": "32 GB",
+      "vcpu": "8 vCPUs",
+      "disk": "640 GB",
+      "transfer": "7 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "164",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 64 GB",
+      "memory": "64 GB",
+      "vcpu": "16 vCPUs",
+      "disk": "1280 GB",
+      "transfer": "8 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "384",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 128 GB",
+      "memory": "128 GB",
+      "vcpu": "32 vCPUs",
+      "disk": "1280 GB",
+      "transfer": "9 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "884",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 192 GB",
+      "memory": "192 GB",
+      "vcpu": "48 vCPUs",
+      "disk": "1280 GB",
+      "transfer": "10 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "1,324",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    },
+    {
+      "model": "General Purpose · 256 GB",
+      "memory": "256 GB",
+      "vcpu": "64 vCPUs",
+      "disk": "1280 GB",
+      "transfer": "10 TB",
+      "hourly_price": "Not obtained",
+      "monthly_price": "1,764",
+      "currency": "USD",
+      "annual_price": "Not obtained",
+      "source_url": "https://aws.amazon.com/lightsail/pricing/",
+      "scope": "Linux/Unix, General Purpose, bundle with public IPv4 address",
+      "checked_at": "2026-12-28T02:17:21+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "key": "pricing",
+      "url": "https://aws.amazon.com/lightsail/pricing/",
+      "final_url": "https://aws.amazon.com/lightsail/pricing/",
+      "status": 200,
+      "bytes": 502201,
+      "sha256": "5c5574bba1077650b5ded02009ccd03a8a50edf12dd2297808ddbedafa1c8dd5"
+    },
+    {
+      "key": "billing",
+      "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-frequently-asked-questions-faq-billing-and-account-management.html",
+      "final_url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-frequently-asked-questions-faq-billing-and-account-management.html",
+      "status": 200,
+      "bytes": 28873,
+      "sha256": "1f970a143f1cb3242a41b32bcf32d43df9e26cb9fa408f0e691709cf9eb5e4ed"
+    },
+    {
+      "key": "transfer",
+      "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-data-transfer-allowance.html",
+      "final_url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-data-transfer-allowance.html",
+      "status": 200,
+      "bytes": 34575,
+      "sha256": "d9e36a2bc4e32390af26e54761bba72041ed34ad0a16aa312dbdf2fadf10ad63"
+    },
+    {
+      "key": "snapshots",
+      "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-snapshots.html",
+      "final_url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-snapshots.html",
+      "status": 200,
+      "bytes": 20377,
+      "sha256": "b4a5df5355b43da9e3362fd25a3e418bcd8117d4d5f0cb61b5599b3353f5bbf5"
+    },
+    {
+      "key": "instances",
+      "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-instances.html",
+      "final_url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-instances.html",
+      "status": 200,
+      "bytes": 22972,
+      "sha256": "e635c439df0af25ed13196d1460cb75ee6ada24e89cb4feafc5bda676c095c98"
+    },
+    {
+      "key": "metrics",
+      "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-viewing-instance-health-metrics.html",
+      "final_url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-viewing-instance-health-metrics.html",
+      "status": 200,
+      "bytes": 27131,
+      "sha256": "217951cdd307f734872da5f992ccfbd9aa06ceb1ad1da3b3c3c41de693d1736b"
+    },
+    {
+      "key": "agreement",
+      "url": "https://aws.amazon.com/agreement/app/?language=en_US",
+      "final_url": "https://aws.amazon.com/agreement/app/?language=en_US",
+      "status": 200,
+      "bytes": 510687,
+      "sha256": "212156d236b03ee8a0e085ed998b4c96831bebca6c7c71e6d7d1db370761f581"
+    }
+  ],
+  "billing_sources": [
+    "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-frequently-asked-questions-faq-billing-and-account-management.html",
+    "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-data-transfer-allowance.html",
+    "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-snapshots.html",
+    "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-instances.html",
+    "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-viewing-instance-health-metrics.html",
+    "https://aws.amazon.com/agreement/app/?language=en_US"
+  ],
+  "historical_snapshot": {
+    "checked_at": "2026-11-13T04:06:55+00:00",
+    "note": "Retained prior deployed snapshot. The earlier body and five-small-bundle calculations keep their 2026-11-13 date; that date is historical and must not be read as today’s conclusion."
+  },
+  "not_obtained": [
+    "Annual or prepaid Lightsail bundle list price for every row",
+    "Plan-by-plan hourly price for all bundles except the official $0.0067/hour cheapest Linux plan",
+    "Sub-hour billing rounding rule for instance usage",
+    "Tax-inclusive checkout total",
+    "Account-specific Free Tier eligibility, credits, live regional inventory and final invoice rounding",
+    "Public per-instance data-transfer overage spending cap",
+    "Lightsail-specific historical price-increase notice announcement"
+  ],
+  "not_obtained_counts": {
+    "table_annual_missing_cells": 11,
+    "table_hourly_missing_cells": 10,
+    "boundary_not_obtained_items": 7,
+    "total_missing_fields": 28
+  }
+}
