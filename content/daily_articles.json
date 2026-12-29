@@ -128,5 +128,15 @@
     "status": "published",
     "checked": "2026-12-28T03:12:23.465049+00:00",
     "notes": "D1 domain renewal cluster. Three priced .com rows use public official registrar cells; blocked or cookie-gated registrars are labelled Not obtained. Three-year totals use first-year + renewal + renewal only."
+  },
+  {
+    "route": "/cheapest-domain-registrar/",
+    "title": "Cheapest domain registrar: .com first-year, renewal and three-year total",
+    "description": "Official public .com registrar comparison checked 2026-12-29: first-year, renewal, renewal increase and three-year total for Cloudflare, Porkbun and IONOS; prepaid Hostinger condition kept separate; blocked registrars are marked Not obtained.",
+    "body_file": "cheapest-domain-registrar.html",
+    "gap": "域名注册商三年总价对比：首年、续费、涨幅与三年总成本；区分年付模型与多年预付条件",
+    "status": "published",
+    "checked": "2026-12-29T03:09:47.745317+00:00",
+    "notes": "D2 domain registrar cluster. Three annual-model .com rows use official public registrar cells; Hostinger's 3-year prepaid condition is separated from the annual comparison. Blocked or cookie-gated registrars are labelled Not obtained; third-party listicle prices were not used."
   }
 ]

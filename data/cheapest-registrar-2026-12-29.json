@@ -1,0 +1,145 @@
+{
+  "route": "/cheapest-domain-registrar/",
+  "checked_date": "2026-12-29",
+  "fetched_at": "2026-12-29T03:09:47.745317+00:00",
+  "cluster_day": "D2",
+  "keyword": "cheapest domain registrar",
+  "scope": "One standard non-premium .com domain, USD, before tax. Premium domains, marketplace listings, hosting bundles, email, privacy add-ons, taxes, account-specific credits and regional stock are excluded. The annual comparison uses a one-year first registration term and repeats the checked renewal price for years two and three; prepaid multi-year terms are shown separately and are not mixed into that annual model.",
+  "dedup": {
+    "conclusion": "New page.",
+    "existing_related_page": "/domain-renewal-price/",
+    "reason": "The existing D1 page answers renewal price, renewal cost and renewal fees for checked registrars. D2 answers which registrar has the cheapest three-year total, separates year-one offers from renewal years, and keeps conditioned prepaid rows separate from the annual comparison. No existing page owns the cheapest-registrar ranking angle."
+  },
+  "priced_rows": [
+    {
+      "rank_by_three_year_total": 1,
+      "registrar": "Cloudflare Registrar",
+      "tld": ".com",
+      "first_year_usd": "11.17",
+      "renewal_usd": "11.17",
+      "renewal_increase_pct": "0.00",
+      "three_year_usd": "33.51",
+      "formula": "11.17 + 11.17 + 11.17 = 33.51",
+      "condition": "Standard non-premium .com, USD list fees before tax; registration, renewal and transfer cells match in the public USD registrar table.",
+      "source": {
+        "url": "https://pricing.registrar.cloudflare.com/",
+        "final_url": "https://pricing.registrar.cloudflare.com/",
+        "status": 200,
+        "bytes": 720019,
+        "sha256": "3bc12f622ac7c8821e9883ce51bbf0e92fba735ccae398a76414dd26aee4a002",
+        "checked_label": "2026-12-29 03:09:47 UTC"
+      }
+    },
+    {
+      "rank_by_three_year_total": 2,
+      "registrar": "Porkbun",
+      "tld": ".com",
+      "first_year_usd": "11.81",
+      "renewal_usd": "11.81",
+      "renewal_increase_pct": "0.00",
+      "three_year_usd": "35.43",
+      "formula": "11.81 + 11.81 + 11.81 = 35.43",
+      "condition": "Standard non-premium .com, USD list fees before tax; registration and renewal cells match in the public domain pricing page.",
+      "source": {
+        "url": "https://porkbun.com/products/domains",
+        "final_url": "https://porkbun.com/products/domains",
+        "status": 200,
+        "bytes": 799587,
+        "sha256": "a0226f3da17aa30002ab8f569e1fff0737419617e18328b89ea92c447008c521",
+        "checked_label": "2026-12-29 03:09:47 UTC"
+      }
+    },
+    {
+      "rank_by_three_year_total": 3,
+      "registrar": "IONOS",
+      "tld": ".com",
+      "first_year_usd": "1.00",
+      "renewal_usd": "20.00",
+      "renewal_increase_pct": "1900.00",
+      "three_year_usd": "41.00",
+      "formula": "1.00 + 20.00 + 20.00 = 41.00",
+      "condition": "The $1.00 first-year row is the US first-time purchase Welcome offer; the regular renewal fee applies after year one. Domain bundle and existing-customer special offer cells are separate conditions and are not substituted here.",
+      "source": {
+        "url": "https://www.ionos.com/domains/domain-name-prices.html",
+        "final_url": "https://www.ionos.com/domains/domain-name-prices.html",
+        "status": 200,
+        "bytes": 2224552,
+        "sha256": "ff15f368d003e35055f0db431b8312684cc5328d658638d395eb6d75b883a09c",
+        "checked_label": "2026-12-29 03:09:47 UTC"
+      }
+    }
+  ],
+  "special_prepaid_rows": [
+    {
+      "registrar": "Hostinger",
+      "tld": ".com",
+      "condition_read": "The public domains page says a .com is $0.01 for the first year with a 3-year term, $39.99 due today for 3 years, and renews at $19.99/year after that term.",
+      "first_year_annual_model": "Not obtained: the $0.01 cell is tied to a 3-year term, not a standalone one-year registration price.",
+      "renewal_usd": "19.99/year after the 3-year term",
+      "renewal_increase_pct": "Not obtained: the first-year and renewal inputs are different purchase conditions.",
+      "annual_three_year_total": "Not obtained under the annual first-year + renewal + renewal model.",
+      "prepaid_three_year_usd": "39.99 due today for a 3-year term",
+      "source": {
+        "url": "https://www.hostinger.com/domains",
+        "final_url": "https://www.hostinger.com/domains",
+        "status": 200,
+        "bytes": 621648,
+        "sha256": "add20f34f95b6aa5138c86f9da2a86d7b352eae587e8f9b8fe909f0ab3b557ff",
+        "checked_label": "2026-12-29 03:09:47 UTC"
+      }
+    }
+  ],
+  "blocked_registrars": [
+    {
+      "registrar": "Namecheap",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "Official Namecheap pages returned HTTP 403 behind a Cloudflare challenge; no public price cell was read.",
+      "attempted_urls": ["https://accessible.namecheap.com/", "https://www.namecheap.com/domains/", "https://www.namecheap.com/domains/com/"]
+    },
+    {
+      "registrar": "Name.com",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "The public pricing HTML loaded, but its price AJAX endpoint returned HTTP 400 requiring cookies; the mapped .com row was not read.",
+      "attempted_urls": ["https://www.name.com/pricing", "https://www.name.com/ajax/pricing/?duration=1"]
+    },
+    {
+      "registrar": "Domain.com",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "The public domains page returned HTTP 403; no price cell was read.",
+      "attempted_urls": ["https://www.domain.com/domains/"]
+    },
+    {
+      "registrar": "GoDaddy",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "Official GoDaddy home and pricing routes returned HTTP 403 Access Denied; no price cell was read.",
+      "attempted_urls": ["https://www.godaddy.com/", "https://www.godaddy.com/pricing/domains"]
+    },
+    {
+      "registrar": "Dynadot",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "The official pricing URL returned HTTP 403 behind a Cloudflare challenge; no price cell was read.",
+      "attempted_urls": ["https://www.dynadot.com/domain/pricing.html"]
+    },
+    {
+      "registrar": "NameSilo",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "The attempted official pricing path returned HTTP 404; no public .com price cell was read from an official page.",
+      "attempted_urls": ["https://www.namesilo.com/pricing/domain-names"]
+    },
+    {
+      "registrar": "Spaceship",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "The official pricing URL returned HTTP 403 behind a Cloudflare challenge; no price cell was read.",
+      "attempted_urls": ["https://www.spaceship.com/domains/pricing/"]
+    },
+    {
+      "registrar": "Squarespace",
+      "fields_not_obtained": ["first_year_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "Support articles describe common TLDs at $20 per year and a free domain renewing for $20 after one year, but a standalone public .com registration tariff list was not read; first-year, increase and annual three-year total are Not obtained.",
+      "attempted_urls": ["https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ", "https://support.squarespace.com/hc/en-us/articles/217963508-Starting-with-a-Squarespace-domain"]
+    }
+  ],
+  "missing_field_count": 32,
+  "calculation_policy": "Annual three-year total = first-year price + renewal price + renewal price. If either first-year or renewal input is missing, the annual three-year total is Not obtained. A prepaid multi-year term is reported only with its own checkout condition; it is not converted into the annual model. No monthly VPS price is multiplied into a domain total, and no third-party listicle price is used.",
+  "serp_observation": "The 2026-12-29 search surface returned third-party comparison/listicle hosts; their rankings and prices were not copied or used as official evidence."
+}
