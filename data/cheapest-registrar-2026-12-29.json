@@ -134,8 +134,8 @@
     },
     {
       "registrar": "Squarespace",
-      "fields_not_obtained": ["first_year_usd", "renewal_increase_pct", "three_year_usd"],
-      "reason": "Support articles describe common TLDs at $20 per year and a free domain renewing for $20 after one year, but a standalone public .com registration tariff list was not read; first-year, increase and annual three-year total are Not obtained.",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd"],
+      "reason": "Support articles describe common TLDs at $20 per year and a free domain renewing for $20 after one year, but a standalone public .com registration tariff list was not read; standalone .com first-year, renewal, increase and annual three-year total are Not obtained.",
       "attempted_urls": ["https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ", "https://support.squarespace.com/hc/en-us/articles/217963508-Starting-with-a-Squarespace-domain"]
     }
   ],
