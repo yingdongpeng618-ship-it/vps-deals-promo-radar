@@ -138,5 +138,15 @@
     "status": "published",
     "checked": "2026-12-29T03:09:47.745317+00:00",
     "notes": "D2 domain registrar cluster. Three annual-model .com rows use official public registrar cells; Hostinger's 3-year prepaid condition is separated from the annual comparison. Blocked or cookie-gated registrars are labelled Not obtained; third-party listicle prices were not used."
+  },
+  {
+    "route": "/domain-transfer-price/",
+    "title": "Domain transfer price: .com transfer fee, renewal after moving and savings check",
+    "description": "Official public .com domain transfer prices checked 2026-12-30: Hostinger $9.99, Cloudflare $11.17 and Porkbun $11.81 transfer-in charges, renewal rates, IONOS unresolved transfer fee, and Not obtained blocked registrars.",
+    "body_file": "domain-transfer-price.html",
+    "gap": "Domain transfer cluster: transfer-in price, renewal after move, transfer extension wording, savings formula and unresolved or blocked registrar tariffs.",
+    "status": "published",
+    "checked": "2026-12-30T02:08:01+00:00",
+    "notes": "D3 domain transfer cluster. Reconciled transfer-in and renewal rows use official public registrar pages; IONOS transfer fee is unresolved between its transfer page and pricing-table cell; blocked or cookie-gated registrars are Not obtained; no third-party listicle price was used."
   }
 ]

@@ -1,0 +1,251 @@
+{
+  "route": "/domain-transfer-price/",
+  "checked_date": "2026-12-30",
+  "fetched_at": "2026-12-30T02:08:01+00:00",
+  "cluster_day": "D3",
+  "keyword": "transfer domain cheapest",
+  "scope": "One standard non-premium .com domain, USD list fees, before tax. Premium domains, marketplace listings, hosting bundles, email, privacy add-ons, taxes, account credits and regional stock are excluded. Transfer-in price and renewal after transfer are reported separately; no multi-year personal saving total is calculated without the current registrar renewal.",
+  "dedup": {
+    "conclusion": "New page.",
+    "existing_related_pages": [
+      "/domain-renewal-price/",
+      "/cheapest-domain-registrar/"
+    ],
+    "reason": "D1 positively answers renewal price, renewal cost and renewal fees; D2 answers first-year, renewal and three-year registrar ranking. Neither existing page owns the transfer-in price, whether a transfer adds a registration year, or the transfer savings and payback calculation. D3 links back to both companion pages."
+  },
+  "priced_rows": [
+    {
+      "rank_by_transfer_in_price": 1,
+      "registrar": "Hostinger",
+      "tld": ".com",
+      "transfer_in_usd": "9.99",
+      "renewal_usd": "19.99/year",
+      "condition": "The public transfer page lists the .com row with a $9.99 transfer price and $19.99/year renewal. The FAQ says the transfer fee depends on the extension; for most eligible extensions such as .com, .net and .org, the transfer adds one year to the expiration date. A free transfer tied to an eligible 12-month-or-longer hosting plan is excluded from this standalone row.",
+      "source": {
+        "url": "https://www.hostinger.com/transfer-domain",
+        "final_url": "https://www.hostinger.com/transfer-domain",
+        "status": 200,
+        "bytes": 509798,
+        "sha256": "e5fef697828ed0c0d3cd00c5ae66c3a14c22764ad7dc1663fd730b9ddbe1bb84",
+        "snapshot": "work/domain-transfer/hostinger_transfer.html",
+        "checked_label": "2026-12-30 02:06 UTC"
+      }
+    },
+    {
+      "rank_by_transfer_in_price": 2,
+      "registrar": "Cloudflare Registrar",
+      "tld": ".com",
+      "transfer_in_usd": "11.17",
+      "renewal_usd": "11.17/year",
+      "condition": "The public USD table matches the .com registration, renewal and transfer cells at $11.17.",
+      "source": {
+        "url": "https://pricing.registrar.cloudflare.com/",
+        "final_url": "https://pricing.registrar.cloudflare.com/",
+        "status": 200,
+        "bytes": 720019,
+        "sha256": "9a03c3c6d6260cbf97eb29b74f367dfe97fdafa32b126f562033925b7ed9e15b",
+        "snapshot": "work/domain-transfer/cloudflare_pricing.html",
+        "checked_label": "2026-12-30 02:04 UTC"
+      }
+    },
+    {
+      "rank_by_transfer_in_price": 3,
+      "registrar": "Porkbun",
+      "tld": ".com",
+      "transfer_in_usd": "11.81",
+      "renewal_usd": "11.81/year",
+      "condition": "The public domain pricing page matches the .com registration, renewal and transfer cells at $11.81.",
+      "source": {
+        "url": "https://porkbun.com/products/domains",
+        "final_url": "https://porkbun.com/products/domains",
+        "status": 200,
+        "bytes": 796785,
+        "sha256": "84fb012efa7056a96b8a18d8093f8e5bac7346bb86a6197bd5346c7ed1dd0d0a",
+        "snapshot": "work/domain-transfer/porkbun_domains.html",
+        "checked_label": "2026-12-30 02:04 UTC"
+      }
+    }
+  ],
+  "ambiguous_rows": [
+    {
+      "registrar": "IONOS",
+      "tld": ".com",
+      "transfer_in_usd": "Not obtained: unresolved public-surface conflict.",
+      "renewal_usd": "20.00/year",
+      "transfer_page_statement": "The dedicated transfer page states that IONOS provides domain transfers at 0 cost, does not charge a domain transfer fee, and that the customer pays for the first year of renewal; remaining current registration time is added to the new renewal period.",
+      "pricing_table_signal": "The pricing table .com row has a Domain transfers cell showing $9.50, while the column tooltip says domain transfers are always free and only renewal after the prepaid period is paid.",
+      "resolution": "Static public HTML did not reconcile the $9.50 table cell against the transfer-page 0-cost statement, so no determined standalone transfer fee is published for IONOS. The $20.00 regular renewal fee is taken from the pricing-table .com renewal cell.",
+      "sources": [
+        {
+          "url": "https://www.ionos.com/domains/domain-transfer",
+          "final_url": "https://www.ionos.com/domains/domain-transfer",
+          "status": 200,
+          "bytes": 803421,
+          "sha256": "bd8e5a97193da57ef6d3f7e1050a9accc41f3b2d3f966bdc4bdd5f358ae7ea64",
+          "snapshot": "work/domain-transfer/ionos_transfer.html",
+          "checked_label": "2026-12-30 02:06 UTC"
+        },
+        {
+          "url": "https://www.ionos.com/domains/domain-name-prices.html",
+          "final_url": "https://www.ionos.com/domains/domain-name-prices.html",
+          "status": 200,
+          "bytes": 2224552,
+          "sha256": "ff15f368d003e35055f0db431b8312684cc5328d658638d395eb6d75b883a09c",
+          "snapshot": "work/domain-transfer/ionos_pricing.html",
+          "checked_label": "2026-12-30 02:04 UTC"
+        }
+      ]
+    }
+  ],
+  "blocked_registrars": [
+    {
+      "registrar": "Namecheap",
+      "fields_not_obtained": [
+        "transfer_in_usd",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "Official Namecheap pages returned HTTP 403 behind a Cloudflare challenge; no public .com transfer cell was read.",
+      "attempted_urls": [
+        "https://www.namecheap.com/domains/com/"
+      ]
+    },
+    {
+      "registrar": "Name.com",
+      "fields_not_obtained": [
+        "transfer_in_usd",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "The transfer and pricing HTML loaded, but the .com transfer price depends on JavaScript, cookies or an AJAX price endpoint; the public static page did not expose a readable tariff.",
+      "attempted_urls": [
+        "https://www.name.com/domain-transfer",
+        "https://www.name.com/pricing"
+      ],
+      "snapshots": [
+        {
+          "url": "https://www.name.com/domain-transfer",
+          "final_url": "https://www.name.com/domain-transfer",
+          "status": 200,
+          "bytes": 265823,
+          "sha256": "af7bdf3ed28aca29c1c506f4ca8c5da26c1fa06c581041f3a2367c8f295ccddb",
+          "snapshot": "work/domain-transfer/namecom_transfer.html",
+          "checked_label": "2026-12-30 02:07 UTC"
+        },
+        {
+          "url": "https://www.name.com/pricing",
+          "final_url": "https://www.name.com/pricing",
+          "status": 200,
+          "bytes": 74897,
+          "sha256": "a0f42271215ea992d2e57755242a8e47f5b3f5fbb146e201dd15ffe8e00277c2",
+          "snapshot": "work/domain-transfer/namecom_pricing.html",
+          "checked_label": "2026-12-30 02:04 UTC"
+        }
+      ]
+    },
+    {
+      "registrar": "Domain.com",
+      "fields_not_obtained": [
+        "transfer_in_usd",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "The public domains page returned HTTP 403; no public .com transfer cell was read.",
+      "attempted_urls": [
+        "https://www.domain.com/domains/"
+      ]
+    },
+    {
+      "registrar": "GoDaddy",
+      "fields_not_obtained": [
+        "transfer_in_usd",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "The official pricing route returned HTTP 403 Access Denied; no public .com transfer cell was read.",
+      "attempted_urls": [
+        "https://www.godaddy.com/pricing/domains"
+      ]
+    },
+    {
+      "registrar": "Dynadot",
+      "fields_not_obtained": [
+        "transfer_in_usd",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "The official pricing URL returned HTTP 403 behind a Cloudflare challenge; no public .com transfer cell was read.",
+      "attempted_urls": [
+        "https://www.dynadot.com/domain/pricing.html"
+      ]
+    },
+    {
+      "registrar": "NameSilo",
+      "fields_not_obtained": [
+        "transfer_in_usd",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "The attempted official pricing path returned HTTP 404; no public .com transfer cell was read.",
+      "attempted_urls": [
+        "https://www.namesilo.com/pricing/domain-names"
+      ]
+    },
+    {
+      "registrar": "Spaceship",
+      "fields_not_obtained": [
+        "transfer_in_usd",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "The official pricing URL returned HTTP 403 behind a Cloudflare challenge; no public .com transfer cell was read.",
+      "attempted_urls": [
+        "https://www.spaceship.com/domains/pricing/"
+      ]
+    },
+    {
+      "registrar": "Squarespace",
+      "fields_not_obtained": [
+        "standalone_com_transfer_tariff",
+        "renewal_usd",
+        "annual_saving",
+        "payback"
+      ],
+      "reason": "The support article says transferring is free, but a registration fee extends ownership by one year; pricing depends on TLD and eligibility. No standalone public .com transfer or renewal tariff was read.",
+      "attempted_urls": [
+        "https://support.squarespace.com/hc/en-us/articles/206542037-Transfer-a-domain-to-a-Squarespace-site",
+        "https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ"
+      ],
+      "snapshots": [
+        {
+          "url": "https://support.squarespace.com/hc/en-us/articles/206542037-Transfer-a-domain-to-a-Squarespace-site",
+          "final_url": "https://support.squarespace.com/hc/en-us/articles/206542037-Transfer-a-domain-to-a-Squarespace-site",
+          "status": 200,
+          "bytes": 138089,
+          "sha256": "06df9d65cabfdc539f0a81526a787c1a0b3d9639253efc0c4a9a9278dca6dfcf",
+          "snapshot": "work/domain-transfer/squarespace_transfer_article.html",
+          "checked_label": "2026-12-30 02:07 UTC"
+        },
+        {
+          "url": "https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ",
+          "final_url": "https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ",
+          "status": 200,
+          "bytes": 139590,
+          "sha256": "930f596d2d8cd8aa17c012e6523722abc1fae1e939deb40fda2dde8554e11b5c",
+          "snapshot": "work/domain-transfer/squarespace_faq.html",
+          "checked_label": "2026-12-30 02:04 UTC"
+        }
+      ]
+    }
+  ],
+  "missing_field_count": 33,
+  "calculation_policy": "Annual saving = current renewal price minus destination renewal price. Transfer payback = transfer-in price divided by positive annual saving. The current registrar renewal was not obtained, so no annual saving or payback period is published. Transfer-in price, renewal after transfer and any bundled hosting condition are not mixed into one long-term total. No monthly VPS price is multiplied into a domain total, and no third-party listicle price or ranking is used.",
+  "search_observation": "Third-party comparison and listicle rankings were not used as price evidence in this D3 check."
+}
