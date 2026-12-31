@@ -140,8 +140,10 @@
     {
       "registrar": "GoDaddy",
       "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
-      "reason": "The US pricing routes returned a blank/interstitial body to the browser and HTTP 403 to script fetch; the site geo-redirected to jp.godaddy.com, where only JPY 3-year bundled promotions were visible (a .com at JPY 1 first year requiring a 3-year purchase, renewing at JPY 3,699 the following year). No standalone USD standard non-premium .com first-year or renewal cell was read, and no JPY figure is converted into USD.",
-      "attempted_urls": ["https://www.godaddy.com/pricing/domains", "https://www.godaddy.com/", "https://jp.godaddy.com/pricing"]
+      "reason": "First pass: the US pricing routes returned a blank/interstitial body to the browser and HTTP 403 to script fetch; the site geo-redirected to jp.godaddy.com, where only JPY 3-year bundled promotions were visible (a .com at JPY 1 first year requiring a 3-year purchase, renewing at JPY 3,699 the following year). Re-checked 2026-12-31 07:20:13 UTC in the real browser: every www.godaddy.com route (home, /domains, /pricing/domains, /domainsearch/find, /help) was edge-redirected to the JP store (jp.godaddy.com, ja-JP) by exit-IP geolocation; country, locale and currency URL parameters (?country=US&lang=en, ?locale=en-US&currency=USD) were ignored, and the US /pricing/domains route returns a 404 on the JP store. The JP store shows only JPY bundled terms and new-customer welcome offers. No standalone USD standard non-premium .com first-year or renewal cell was read, and no JPY figure is converted into USD.",
+      "attempted_urls": ["https://www.godaddy.com/pricing/domains", "https://www.godaddy.com/", "https://jp.godaddy.com/pricing", "https://www.godaddy.com/domains", "https://www.godaddy.com/domainsearch/find", "https://help.godaddy.com/", "https://jp.godaddy.com/domains/gtld-domain-names"],
+      "rechecked_at": "2026-12-31 07:20:13 UTC",
+      "blocked_by": "Exit IP geolocation (Tokyo edge) forced a 301 to jp.godaddy.com; no in-page region switch or URL parameter reached the USD US store."
     }
   ],
   "third_party_policy": "Third-party comparison, coupon and blog prices were not used as evidence. No search volume, keyword difficulty, bid, index count, click or ranking was estimated; GSC/GA4 readings were not available in this run."
