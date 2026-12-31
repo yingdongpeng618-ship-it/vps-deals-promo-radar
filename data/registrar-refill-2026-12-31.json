@@ -103,6 +103,28 @@
         "currency": "USD",
         "checked_label": "2026-12-31 06:48:48 UTC"
       }
+    },
+    {
+      "registrar": "GoDaddy",
+      "tld": ".com",
+      "first_year_usd": "22.99",
+      "renewal_usd": "22.99",
+      "renewal_increase_pct": "0.00",
+      "three_year_usd": "68.97",
+      "average_per_year_usd": "22.99",
+      "formula": "22.99 + 22.99 + 22.99 = 68.97; 68.97 / 3 = 22.99; (22.99 - 22.99) / 22.99 x 100 = 0.00.",
+      "condition": "Read from the US store through the 64.105.72.112 US exit SOCKS5 tunnel (local 127.0.0.1:11081), en-US, USD. Regular list first-year cell $22.99 is the struck-through list price beside the promo; renewal $22.99/year (.com Renewal Offer in the page schema; 'Additional year(s) $22.99'). Separate conditions not used in the annual model: $0.01 /1st yr requires a 3-year purchase; GDWELCOME code $4.99 new-customer .com; $0.01 transfer-in with 3-year purchase; Discount Domain Club $9.99/mo wholesale 40%-60% off. Eligible domains include free WHOIS privacy.",
+      "source": {
+        "url": "https://www.godaddy.com/tlds/com-domain",
+        "final_url": "https://www.godaddy.com/tlds/com-domain",
+        "status": 200,
+        "read_method": "real Chrome over US SOCKS5 tunnel; DOM and schema.org Offer read; snapshot 552,823 bytes",
+        "bytes": 552823,
+        "sha256": "6f585af85b53bad4f6c1866adef2721443499b92070b784ebcc7420a422a4f6f",
+        "currency": "USD",
+        "exit_ip": "64.105.72.112",
+        "checked_label": "2026-12-31 08:10:53 UTC"
+      }
     }
   ],
   "partial_rows": [
@@ -139,11 +161,14 @@
   "blocked_registrars": [
     {
       "registrar": "GoDaddy",
-      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
-      "reason": "First pass: the US pricing routes returned a blank/interstitial body to the browser and HTTP 403 to script fetch; the site geo-redirected to jp.godaddy.com, where only JPY 3-year bundled promotions were visible (a .com at JPY 1 first year requiring a 3-year purchase, renewing at JPY 3,699 the following year). Re-checked 2026-12-31 07:20:13 UTC in the real browser: every www.godaddy.com route (home, /domains, /pricing/domains, /domainsearch/find, /help) was edge-redirected to the JP store (jp.godaddy.com, ja-JP) by exit-IP geolocation; country, locale and currency URL parameters (?country=US&lang=en, ?locale=en-US&currency=USD) were ignored, and the US /pricing/domains route returns a 404 on the JP store. The JP store shows only JPY bundled terms and new-customer welcome offers. No standalone USD standard non-premium .com first-year or renewal cell was read, and no JPY figure is converted into USD.",
-      "attempted_urls": ["https://www.godaddy.com/pricing/domains", "https://www.godaddy.com/", "https://jp.godaddy.com/pricing", "https://www.godaddy.com/domains", "https://www.godaddy.com/domainsearch/find", "https://help.godaddy.com/", "https://jp.godaddy.com/domains/gtld-domain-names"],
+      "status": "resolved 2026-12-31 08:10:53 UTC; see annual_model_new_rows",
+      "fields_obtained": {"first_year_usd": "22.99", "renewal_usd": "22.99", "renewal_increase_pct": "0.00", "three_year_usd": "68.97", "average_per_year_usd": "22.99"},
+      "reason": "Historical blocker, kept for traceability: first pass and the 2026-12-31 07:20:13 UTC recheck from the Tokyo exit IP geo-redirected every www.godaddy.com route to jp.godaddy.com (ja-JP, JPY); country/locale/currency parameters were ignored and /pricing/domains 404'd on the JP store. Resolved after routing the real Chrome instance through the 64.105.72.112 US exit SOCKS5 tunnel (127.0.0.1:11081): the en-US USD US store loaded, and the .com list first year, renewal and schema Renewal Offer were read. No JPY figure was converted to USD.",
+      "attempted_urls": ["https://www.godaddy.com/pricing/domains", "https://www.godaddy.com/", "https://jp.godaddy.com/pricing", "https://www.godaddy.com/domains", "https://www.godaddy.com/domainsearch/find", "https://help.godaddy.com/", "https://jp.godaddy.com/domains/gtld-domain-names", "https://www.godaddy.com/tlds/com-domain"],
       "rechecked_at": "2026-12-31 07:20:13 UTC",
-      "blocked_by": "Exit IP geolocation (Tokyo edge) forced a 301 to jp.godaddy.com; no in-page region switch or URL parameter reached the USD US store."
+      "resolved_at": "2026-12-31 08:10:53 UTC",
+      "blocked_by": "Exit IP geolocation (Tokyo edge) forced a 301 to jp.godaddy.com; bypassed via the US 64.105.72.112 SOCKS5 tunnel.",
+      "resolved_via": "ssh -D 11081 root@64.105.72.112; independent Chrome --proxy-server=socks5://127.0.0.1:11081 on debug port 9223"
     }
   ],
   "third_party_policy": "Third-party comparison, coupon and blog prices were not used as evidence. No search volume, keyword difficulty, bid, index count, click or ranking was estimated; GSC/GA4 readings were not available in this run."
