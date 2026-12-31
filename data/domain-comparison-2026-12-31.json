@@ -1,0 +1,89 @@
+{
+  "route": "/cheapest-domain-registrar/",
+  "merged_into_existing_page": true,
+  "checked_date": "2026-12-31",
+  "fetched_at": "2026-12-31T01:59:00+00:00",
+  "cluster_day": "D4",
+  "keyword": "domain price comparison",
+  "planned_slug_not_created": "/domain-price-comparison/",
+  "scope": "One standard non-premium .com domain, USD, before tax. Premium domains, marketplace listings, hosting bundles, email, privacy add-ons, taxes, account credits and regional stock are excluded. The annual model repeats the checked renewal price for years two and three; prepaid multi-year terms are shown separately and are not mixed into that annual model.",
+  "dedup": {
+    "conclusion": "Merge into existing page. No new slug.",
+    "existing_related_page": "/cheapest-domain-registrar/",
+    "related_pages": ["/domain-renewal-price/", "/domain-transfer-price/"],
+    "reason": "The existing D2 page already presents the verified official .com first-year and renewal cells side by side, along with the three-year total. The D4 search angle (first-year price, renewal price, three-year average) is a derived view over the same verified registrar rows. Opening a second slug would repeat the same rows and sources and compete for the near-synonym comparison term, so the average-cost subsection and internal links are added to the existing D2 page instead. D1 owns renewal pricing and D3 owns transfer pricing; those are linked, not repeated."
+  },
+  "average_rows_annual_model": [
+    {
+      "registrar": "Cloudflare Registrar",
+      "tld": ".com",
+      "first_year_usd": "11.17",
+      "renewal_usd": "11.17",
+      "three_year_usd": "33.51",
+      "average_per_year_usd": "11.17",
+      "formula": "33.51 / 3 = 11.17 per year; 11.17 + 11.17 + 11.17 = 33.51",
+      "condition": "Registration and renewal cells match in the public USD registrar table; flat tariff, no renewal drop-off in the checked cells.",
+      "source": {
+        "url": "https://pricing.registrar.cloudflare.com/",
+        "status": 200,
+        "checked_label": "2026-12-29 03:09:47 UTC",
+        "evidence_ref": "data/cheapest-registrar-2026-12-29.json"
+      }
+    },
+    {
+      "registrar": "Porkbun",
+      "tld": ".com",
+      "first_year_usd": "11.81",
+      "renewal_usd": "11.81",
+      "three_year_usd": "35.43",
+      "average_per_year_usd": "11.81",
+      "formula": "35.43 / 3 = 11.81 per year; 11.81 + 11.81 + 11.81 = 35.43",
+      "condition": "Registration and renewal cells match in the public domain pricing page; flat tariff, no renewal drop-off in the checked cells.",
+      "source": {
+        "url": "https://porkbun.com/products/domains",
+        "status": 200,
+        "checked_label": "2026-12-29 03:09:47 UTC",
+        "evidence_ref": "data/cheapest-registrar-2026-12-29.json"
+      }
+    },
+    {
+      "registrar": "IONOS",
+      "tld": ".com",
+      "first_year_usd": "1.00",
+      "renewal_usd": "20.00",
+      "three_year_usd": "41.00",
+      "average_per_year_usd": "13.67",
+      "formula": "41.00 / 3 = 13.67 per year; 1.00 + 20.00 + 20.00 = 41.00",
+      "condition": "The $1.00 first-year row is the US first-time purchase Welcome offer; the regular renewal fee applies after year one. The three-year average smooths that offer across three years; it is not a quoted annual price from IONOS.",
+      "source": {
+        "url": "https://www.ionos.com/domains/domain-name-prices.html",
+        "status": 200,
+        "checked_label": "2026-12-29 03:09:47 UTC",
+        "evidence_ref": "data/cheapest-registrar-2026-12-29.json"
+      }
+    }
+  ],
+  "prepaid_average_row": {
+    "registrar": "Hostinger",
+    "tld": ".com",
+    "condition_read": "The public domains page says a .com is $0.01 for the first year with a 3-year term, $39.99 due today for 3 years, and renews at $19.99/year after that term.",
+    "prepaid_three_year_usd": "39.99 due today for a 3-year term",
+    "prepaid_equivalent_per_year_usd": "13.33",
+    "prepaid_average_formula": "39.99 / 3 = 13.33 per year over the prepaid term",
+    "renewal_after_term_usd": "19.99/year",
+    "annual_model_fields": "Not obtained: the $0.01 cell is tied to a 3-year term, not a standalone one-year registration price; the prepaid equivalent per year is not ranked against the annual-model rows.",
+    "source": {
+      "url": "https://www.hostinger.com/domains",
+      "status": 200,
+      "checked_label": "2026-12-29 03:09:47 UTC",
+      "evidence_ref": "data/cheapest-registrar-2026-12-29.json"
+    }
+  },
+  "blocked_registrars_reused_from_d2": [
+    "Namecheap", "Name.com", "Domain.com", "GoDaddy", "Dynadot", "NameSilo", "Spaceship", "Squarespace"
+  ],
+  "blocked_note": "These eight registrars have first-year, renewal, increase, three-year total and average fields Not obtained, carried over from data/cheapest-registrar-2026-12-29.json. No price or ranking is estimated for them here.",
+  "other_tld_note": "Cross-TLD .net, .org, .io, .ai, .xyz and .dev tariffs were Not obtained from official public cells in this check. Tracker promo/renewal ranges shown in the search surface were not used as evidence.",
+  "calculation_policy": "Three-year average per year = three-year total / 3, only for annual-model rows whose first-year and renewal inputs are both official. The average is a derived planning figure, not a provider-quoted annual price. If either input is missing, the total and average are Not obtained. A prepaid multi-year term is reported with its own checkout condition and its own per-year equivalent; it is not ranked in the annual model. No monthly VPS price is multiplied into a domain total, and no third-party listicle price is used.",
+  "serp_observation_ref": "work/domain-comparison/serp-2026-12-31.json"
+}
