@@ -84,6 +84,25 @@
         "sha256": "a36e89f2a326e445ef839bb607f8d2f939b5ba3e7b4084d81b091de42101372f",
         "checked_label": "2026-12-31 06:02:22 UTC"
       }
+    },
+    {
+      "registrar": "Dynadot",
+      "tld": ".com",
+      "first_year_usd": "11.62",
+      "renewal_usd": "11.62",
+      "renewal_increase_pct": "0.00",
+      "three_year_usd": "34.86",
+      "average_per_year_usd": "11.62",
+      "formula": "11.62 + 11.62 + 11.62 = 34.86; 34.86 / 3 = 11.62; (11.62 - 11.62) / 11.62 x 100 = 0.00.",
+      "condition": "Regular (non-reseller) tier; .com registration, renewal and transfer cells all read $11.62. Free domain privacy is included (Privacy = Yes) and is not folded into the base register/renewal cell; restore $100.92, grace period 30 days. The transfer promo code COMDEC26 $10.99 is a separate promotional transfer condition and is not used in this annual model.",
+      "source": {
+        "url": "https://www.dynadot.com/domain/pricing",
+        "final_url": "https://www.dynadot.com/domain/prices",
+        "status": 200,
+        "read_method": "browser-read after the human completed the Cloudflare Turnstile challenge in the built-in browser; outerHTML 1,124,764 chars, snapshot not retained as a file",
+        "currency": "USD",
+        "checked_label": "2026-12-31 06:48:48 UTC"
+      }
     }
   ],
   "partial_rows": [
@@ -123,12 +142,6 @@
       "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
       "reason": "The US pricing routes returned a blank/interstitial body to the browser and HTTP 403 to script fetch; the site geo-redirected to jp.godaddy.com, where only JPY 3-year bundled promotions were visible (a .com at JPY 1 first year requiring a 3-year purchase, renewing at JPY 3,699 the following year). No standalone USD standard non-premium .com first-year or renewal cell was read, and no JPY figure is converted into USD.",
       "attempted_urls": ["https://www.godaddy.com/pricing/domains", "https://www.godaddy.com/", "https://jp.godaddy.com/pricing"]
-    },
-    {
-      "registrar": "Dynadot",
-      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
-      "reason": "The official pricing URL stayed on a Cloudflare human-verification interstitial after one reload; no price cell was read and the challenge was not bypassed.",
-      "attempted_urls": ["https://www.dynadot.com/domain/pricing.html"]
     }
   ],
   "third_party_policy": "Third-party comparison, coupon and blog prices were not used as evidence. No search volume, keyword difficulty, bid, index count, click or ranking was estimated; GSC/GA4 readings were not available in this run."
