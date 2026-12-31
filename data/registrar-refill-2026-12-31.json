@@ -1,0 +1,135 @@
+{
+  "route": "/cheapest-domain-registrar/",
+  "checked_date": "2026-12-31",
+  "fetched_at": "2026-12-31T06:02:22.4195195Z",
+  "cluster_day": "D2 refill",
+  "keyword": "cheapest domain registrar",
+  "scope": "One standard non-premium .com domain, USD, before tax. Premium domains, marketplace listings, hosting bundles, email, privacy add-ons, taxes, account-specific credits and regional stock are excluded. The annual model compares a one-year first registration term with two renewal years; prepaid multi-year terms are kept in their own condition row.",
+  "method": "Built-in real browser (chromium) on the production VPS; one retry after a Cloudflare/interstitial challenge. A promotional first-year cell, promo-code price or new-customer welcome offer is recorded as a separate condition and is not substituted for the regular list first-year price in the annual model. Third-party listicle, coupon and blog prices were not used.",
+  "calculation_policy": "Annual three-year total = first-year list price + renewal price + renewal price. Renewal increase = (renewal - first-year) / first-year x 100. Average per year = three-year total / 3. If either first-year or renewal input is missing, the annual three-year total, increase and average are Not obtained. ICANN or privacy add-on fees are listed separately and are not folded into the base registration/renewal cell. No monthly VPS price is multiplied into a domain total, and no currency conversion is performed.",
+  "reused_locked_rows": {
+    "note": "Cloudflare Registrar, Porkbun, IONOS annual-model rows and the Hostinger prepaid row were checked 2026-12-29 and are unchanged in this refill. Their inputs, conditions, bytes and SHA-256 hashes remain in data/cheapest-registrar-2026-12-29.json; the three-year average derivation remains in data/domain-comparison-2026-12-31.json.",
+    "evidence_refs": ["data/cheapest-registrar-2026-12-29.json", "data/domain-comparison-2026-12-31.json"]
+  },
+  "annual_model_new_rows": [
+    {
+      "registrar": "Spaceship",
+      "tld": ".com",
+      "first_year_usd": "9.48",
+      "renewal_usd": "10.68",
+      "renewal_increase_pct": "12.66",
+      "three_year_usd": "30.84",
+      "average_per_year_usd": "10.28",
+      "formula": "9.48 + 10.68 + 10.68 = 30.84; 30.84 / 3 = 10.28; (10.68 - 9.48) / 9.48 x 100 = 12.66.",
+      "condition": "Standard non-premium .com, USD list fees before tax. An ICANN fee of $0.20/yr is listed as a separate add-on and is not folded into the base register/renewal cell. Transfer cell read as $10.18/yr.",
+      "source": {
+        "url": "https://www.spaceship.com/domain-search/pricing/",
+        "final_url": "https://www.spaceship.com/domain-search/pricing/",
+        "status": 200,
+        "read_method": "browser-read; snapshot not retained (script fetch behind challenge)",
+        "checked_label": "2026-12-31 06:02:22 UTC"
+      }
+    },
+    {
+      "registrar": "Namecheap",
+      "tld": ".com",
+      "first_year_usd": "15.98",
+      "renewal_usd": "19.98",
+      "renewal_increase_pct": "25.03",
+      "three_year_usd": "55.94",
+      "average_per_year_usd": "18.65",
+      "formula": "15.98 + 19.98 + 19.98 = 55.94; 55.94 / 3 = 18.65; (19.98 - 15.98) / 15.98 x 100 = 25.03.",
+      "condition": "Regular list first-year registration cell $15.98 is used for the annual model. The public page also shows a first-year Sale cell $12.08 (24% off 1st year, list $15.98), and a separate new-customer promo code NEWCOM648 price $6.48 limited to one domain per user/household; those discounted conditions are not substituted for the regular list first year. 1-year renewal cell $19.98; transfer cell $12.28 Sale (list $15.98).",
+      "source": {
+        "url": "https://www.namecheap.com/domains/registration/gtld/com/",
+        "final_url": "https://www.namecheap.com/domains/registration/gtld/com/",
+        "status": 200,
+        "read_method": "browser-read; snapshot not retained (script fetch behind challenge)",
+        "checked_label": "2026-12-31 06:02:22 UTC"
+      }
+    },
+    {
+      "registrar": "NameSilo",
+      "tld": ".com",
+      "first_year_usd": "19.99",
+      "renewal_usd": "19.99",
+      "renewal_increase_pct": "0.00",
+      "three_year_usd": "59.97",
+      "average_per_year_usd": "19.99",
+      "formula": "19.99 + 19.99 + 19.99 = 59.97; 59.97 / 3 = 19.99; (19.99 - 19.99) / 19.99 x 100 = 0.00.",
+      "condition": "Standard non-premium .com, USD, 1-49 quantity registration tier; registration and renewal cells match. Lower bulk-tier and Discount Program (active account) cells are separate conditions and are not used in the single-domain annual model.",
+      "source": {
+        "url": "https://www.namesilo.com/pricing",
+        "final_url": "https://www.namesilo.com/pricing",
+        "status": 200,
+        "read_method": "browser-read after one challenge reload; snapshot not retained (script fetch behind challenge)",
+        "checked_label": "2026-12-31 06:02:22 UTC"
+      }
+    },
+    {
+      "registrar": "Name.com",
+      "tld": ".com",
+      "first_year_usd": "21.99",
+      "renewal_usd": "21.99",
+      "renewal_increase_pct": "0.00",
+      "three_year_usd": "65.97",
+      "average_per_year_usd": "21.99",
+      "formula": "21.99 + 21.99 + 21.99 = 65.97; 65.97 / 3 = 21.99; (21.99 - 21.99) / 21.99 x 100 = 0.00.",
+      "condition": "Regular list first-year registration cell $21.99 is used for the annual model. The public table also shows a SALE first-year cell $13.99 (list $21.99 struck through); that promotional condition is not substituted for the regular list first year. Renewal and transfer cells both $21.99; restoration $120.00. Currency USD.",
+      "source": {
+        "url": "https://www.name.com/pricing",
+        "final_url": "https://www.name.com/zh-cn/pricing",
+        "status": 200,
+        "bytes": 76371,
+        "sha256": "a36e89f2a326e445ef839bb607f8d2f939b5ba3e7b4084d81b091de42101372f",
+        "checked_label": "2026-12-31 06:02:22 UTC"
+      }
+    }
+  ],
+  "partial_rows": [
+    {
+      "registrar": "Domain.com",
+      "fields_obtained": {"first_year_usd": "5.00"},
+      "fields_not_obtained": ["renewal_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
+      "condition": "The /cheap offers table lists .com at $5.00 first year on a 1-year introductory first-year deal. The page states discounted first-year rates apply for the initial term and standard renewal rates apply after it, but no public .com renewal dollar cell was read; renewal is shown only at checkout.",
+      "reason": "Renewal price, increase, three-year total and average are Not obtained because the renewal input is missing; the $5.00 introductory first-year price is recorded with its deal condition and is not treated as a regular list first year.",
+      "source": {
+        "url": "https://www.domain.com/cheap",
+        "final_url": "https://www.domain.com/cheap",
+        "status": 200,
+        "read_method": "browser-read after one challenge reload; snapshot not retained (script fetch behind challenge)",
+        "checked_label": "2026-12-31 06:02:22 UTC"
+      }
+    },
+    {
+      "registrar": "Squarespace",
+      "fields_obtained": {"renewal_usd": "20.00/year common-TLD cell"},
+      "fields_not_obtained": ["first_year_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
+      "condition": "Support FAQ states common TLDs like .com and .org are $20 per year, and a free domain renews for $20 after the first year. Domains are purchased inside a Squarespace site/plan: an annual billing cycle includes one free domain for year one; additional-domain prices are shown in the domain search page or account dashboard after login.",
+      "reason": "A standalone public .com regular first-year registration tariff was not read, so the first-year input, increase, three-year total and average are Not obtained. The $20/year figure is the FAQ common-TLD annual/renewal cell, not a standalone registrar list.",
+      "source": {
+        "url": "https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ",
+        "final_url": "https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ",
+        "status": 200,
+        "bytes": 139590,
+        "sha256": "611d0a8b2e54e409238b50d1c85ec2359ad25dbc481194e74b826837509941bc",
+        "checked_label": "2026-12-31 06:02:22 UTC"
+      }
+    }
+  ],
+  "blocked_registrars": [
+    {
+      "registrar": "GoDaddy",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
+      "reason": "The US pricing routes returned a blank/interstitial body to the browser and HTTP 403 to script fetch; the site geo-redirected to jp.godaddy.com, where only JPY 3-year bundled promotions were visible (a .com at JPY 1 first year requiring a 3-year purchase, renewing at JPY 3,699 the following year). No standalone USD standard non-premium .com first-year or renewal cell was read, and no JPY figure is converted into USD.",
+      "attempted_urls": ["https://www.godaddy.com/pricing/domains", "https://www.godaddy.com/", "https://jp.godaddy.com/pricing"]
+    },
+    {
+      "registrar": "Dynadot",
+      "fields_not_obtained": ["first_year_usd", "renewal_usd", "renewal_increase_pct", "three_year_usd", "average_per_year_usd"],
+      "reason": "The official pricing URL stayed on a Cloudflare human-verification interstitial after one reload; no price cell was read and the challenge was not bypassed.",
+      "attempted_urls": ["https://www.dynadot.com/domain/pricing.html"]
+    }
+  ],
+  "third_party_policy": "Third-party comparison, coupon and blog prices were not used as evidence. No search volume, keyword difficulty, bid, index count, click or ranking was estimated; GSC/GA4 readings were not available in this run."
+}
