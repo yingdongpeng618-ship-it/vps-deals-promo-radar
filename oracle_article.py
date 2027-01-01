@@ -101,6 +101,10 @@ def body():
         ['Outbound transfer beyond the free amount','Selected origin/destination zone and billable GB beyond allowance','Not obtained in snapshot: route and official rate were needed'],
         ['Paid backup / object storage','Selected storage tier, retained GB and operations','Not obtained in snapshot: tier, quantities and quote were needed'],
     ],'Paid inputs not quoted')
+    result += table(['First-year paid price','Renewal price','Price increase'],[
+        ['Not obtained','Not obtained','Not obtained'],
+    ],'Oracle paid first-year, renewal and price-increase status')
+    result += '''<p>The <strong>$0</strong> Always Free starting cost is a free-tier allowance within published limits, not a paid first-year quote. A paid first-year list price, a separate renewal tariff and a list-price increase are <strong>Not obtained</strong> from the public free-tier page and price list; the Monthly and Annual Flex commitment length, prepayment amount, renewal discount and exit terms were likewise Not obtained. These cells are not carried over from any domain-registration price comparison.</p>'''
     result += '''<p>Data checked against <a href="https://www.oracle.com/cloud/price-list/">Oracle official OCI Price List → Compute, Networking and Storage tables</a>. Checked 2026-11-13 07:11 UTC. Numeric unit-price cells were not obtained in the public page read. No third-party or historical price has been substituted. For a paid account the resource-cost expression is max(0, CPU-hours − applicable free CPU-hours) × CPU rate + max(0, GB-hours − applicable free GB-hours) × memory rate + separately priced storage/network/other services. Every missing input must be resolved before that expression becomes a quote.</p>'''
     result += BILLING
     result += '''<h2>Eligibility, regions and account count</h2>

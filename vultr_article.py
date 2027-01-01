@@ -32,6 +32,9 @@ def _ladder_rows():
             f'<td>{_hourly(plan["hourly_cost"])}</td>'
             f'<td>{_money(plan["monthly_cost"])}</td>'
             "<td>Not obtained</td>"
+            "<td>Not obtained</td>"
+            "<td>Not obtained</td>"
+            "<td>Not obtained</td>"
             f"<td>{CHECKED_LABEL}</td>"
             "</tr>"
         )
@@ -40,9 +43,9 @@ def _ladder_rows():
 
 LADDER = (
     '<h2>Current vc2 Cloud Compute ladder, checked ' + CHECKED_LABEL + '</h2>'
-    '<p>This ladder supplements the retained 2026-11-12 snapshot below. The public plans response was read on <time datetime="' + CHECKED + '">2026-12-27 02:09 UTC</time>; RAM is MB, disk is GB SSD, and traffic is plan bandwidth in GB. Annual/prepaid price is <strong>Not obtained</strong> from the public API and pricing pages; no annual total is derived by multiplying the monthly price by twelve.</p>'
+    '<p>This ladder supplements the retained 2026-11-12 snapshot below. The public plans response was read on <time datetime="' + CHECKED + '">2026-12-27 02:09 UTC</time>; RAM is MB, disk is GB SSD, and traffic is plan bandwidth in GB. Annual/prepaid price is <strong>Not obtained</strong> from the public API and pricing pages; no annual total is derived by multiplying the monthly price by twelve. These vc2 plans are billed monthly, and the public page does not publish a separate first-year list price, a separate renewal tariff, or a list-price increase; those three cells are <strong>Not obtained</strong> and are not carried over from any domain-registration price comparison.</p>'
     '<div class="table-wrap" tabindex="0" role="region" aria-label="Vultr vc2 Cloud Compute current price ladder, scroll horizontally"><table>'
-    '<thead><tr><th scope="col">Plan</th><th scope="col">Memory</th><th scope="col">vCPU</th><th scope="col">Disk</th><th scope="col">Traffic</th><th scope="col">Hourly price</th><th scope="col">Monthly price</th><th scope="col">Annual price</th><th scope="col">Checked</th></tr></thead><tbody>'
+    '<thead><tr><th scope="col">Plan</th><th scope="col">Memory</th><th scope="col">vCPU</th><th scope="col">Disk</th><th scope="col">Traffic</th><th scope="col">Hourly price</th><th scope="col">Monthly price</th><th scope="col">Annual price</th><th scope="col">First-year price</th><th scope="col">Renewal price</th><th scope="col">Price increase</th><th scope="col">Checked</th></tr></thead><tbody>'
     + _ladder_rows() +
     '</tbody></table></div>'
     '<p>Source: <a href="https://api.vultr.com/v2/plans">Vultr public plans API, GET /v2/plans, vc2 records</a>; <a href="https://docs.vultr.com/reference/terraform/data-sources/plan">field units: vultr_plan Attributes Reference</a>. Catalog records do not establish live stock, account eligibility, tax-inclusive checkout, or negotiated pricing.</p>'
@@ -102,6 +105,7 @@ SOURCES_JSON = json.dumps(
         ],
         "not_obtained": [
             "Annual or prepaid vc2 list price",
+            "Separate renewal tariff for vc2 plans",
             "Tax-inclusive checkout total",
             "Account-specific credits, eligibility or live inventory",
             "Final invoice rounding",

@@ -54,15 +54,15 @@ def _ladder_rows():
         rows.append(
             '<tr><th scope="row">' + plan + '</th><td>' + memory + '</td><td>' + vcpu +
             '</td><td>' + disk + '</td><td>' + transfer + '</td><td>' + monthly +
-            '</td><td>Not obtained</td><td>2026-12-26</td></tr>'
+            '</td><td>Not obtained</td><td>Not obtained</td><td>Not obtained</td><td>Not obtained</td><td>2026-12-26</td></tr>'
         )
     return ''.join(rows)
 
 
 LADDER = (
     '<h2>Shared CPU price ladder by plan</h2>'
-    '<p>This ladder repeats the North America Shared CPU shapes from the official CPU pricing card. The monthly cap and specifications below were checked on 2026-12-26; the official card publishes monthly and hourly rates but no annual payment price, so every annual cell is <strong>Not obtained</strong> rather than a twelve-month estimate.</p>'
-    '<div class="table-wrap" tabindex="0" role="region" aria-label="Linode Shared CPU price ladder, scroll horizontally"><table><thead><tr><th>Plan</th><th>Memory</th><th>vCPU</th><th>Local disk</th><th>Transfer</th><th>Monthly cap</th><th>Annual price</th><th>Checked</th></tr></thead><tbody>'
+    '<p>This ladder repeats the North America Shared CPU shapes from the official CPU pricing card. The monthly cap and specifications below were checked on 2026-12-26; the official card publishes monthly and hourly rates but no annual payment price, so every annual cell is <strong>Not obtained</strong> rather than a twelve-month estimate. These Shared CPU plans are billed monthly; the public card does not publish a separate first-year list price, a separate renewal tariff, or a list-price increase, so those three cells are <strong>Not obtained</strong> and are not carried over from any domain-registration comparison.</p>'
+    '<div class="table-wrap" tabindex="0" role="region" aria-label="Linode Shared CPU price ladder, scroll horizontally"><table><thead><tr><th>Plan</th><th>Memory</th><th>vCPU</th><th>Local disk</th><th>Transfer</th><th>Monthly cap</th><th>Annual price</th><th>First-year price</th><th>Renewal price</th><th>Price increase</th><th>Checked</th></tr></thead><tbody>'
     + _ladder_rows() +
     '</tbody></table></div>'
     '<p>Source: <a href="https://www.akamai.com/cloud/pricing/cpu">Akamai official CPU pricing, Shared CPU plans, North America</a>; annual-plan price: <strong>Not obtained</strong> on that official card.</p>'

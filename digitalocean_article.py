@@ -25,6 +25,9 @@ def _ladder_rows():
             f'<td>${escape(plan["hourly_price"])}</td>'
             f'<td>${escape(plan["monthly_price"])}</td>'
             '<td>Not obtained</td>'
+            '<td>Not obtained</td>'
+            '<td>Not obtained</td>'
+            '<td>Not obtained</td>'
             '<td>2026-12-27</td>'
             '</tr>'
         )
@@ -33,9 +36,9 @@ def _ladder_rows():
 
 LADDER = (
     '<h2>Current Basic Regular ladder, checked 2026-12-27</h2>'
-    f'<p>This ladder supplements the retained 2026-11-13 snapshot below. The official Basic Droplets → Regular table was read on <time datetime="{CHECKED}">{CHECKED_LABEL}</time>. RAM, vCPU, SSD and transfer come from that official table; annual or prepaid Droplet price is <strong>Not obtained</strong>, and no annual total is derived by multiplying the monthly price by twelve. Catalog rows do not establish live stock, regional availability, account credits or a tax-inclusive checkout quote.</p>'
+    f'<p>This ladder supplements the retained 2026-11-13 snapshot below. The official Basic Droplets → Regular table was read on <time datetime="{CHECKED}">{CHECKED_LABEL}</time>. RAM, vCPU, SSD and transfer come from that official table; annual or prepaid Droplet price is <strong>Not obtained</strong>, and no annual total is derived by multiplying the monthly price by twelve. These Droplets are billed monthly; the public page does not publish a separate first-year list price, a separate renewal tariff, or a list-price increase, so those three cells are <strong>Not obtained</strong> and are not carried over from any domain-registration comparison. Catalog rows do not establish live stock, regional availability, account credits or a tax-inclusive checkout quote.</p>'
     '<div class="table-wrap" tabindex="0" role="region" aria-label="DigitalOcean Basic Regular current price ladder, scroll horizontally"><table>'
-    '<thead><tr><th scope="col">Plan</th><th scope="col">Memory</th><th scope="col">vCPU</th><th scope="col">Disk</th><th scope="col">Traffic</th><th scope="col">Hourly price</th><th scope="col">Monthly price</th><th scope="col">Annual price</th><th scope="col">Checked</th></tr></thead><tbody>'
+    '<thead><tr><th scope="col">Plan</th><th scope="col">Memory</th><th scope="col">vCPU</th><th scope="col">Disk</th><th scope="col">Traffic</th><th scope="col">Hourly price</th><th scope="col">Monthly price</th><th scope="col">Annual price</th><th scope="col">First-year price</th><th scope="col">Renewal price</th><th scope="col">Price increase</th><th scope="col">Checked</th></tr></thead><tbody>'
     + _ladder_rows() +
     '</tbody></table></div>'
     '<p>Source: <a href="https://www.digitalocean.com/pricing/droplets">DigitalOcean Droplet pricing, Basic Droplets → Regular CPU table</a>; <a href="./sources.json">timestamped source record</a>.</p>'
